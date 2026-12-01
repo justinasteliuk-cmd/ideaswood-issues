@@ -63,6 +63,11 @@ ul.check.plain li::before{background:transparent;box-shadow:inset 0 0 0 2px var(
 .mail code{font:500 1.05rem/1 var(--mono);background:var(--surface);padding:12px 14px;border-radius:8px;border:1px solid var(--line);user-select:all}
 .copy{font:600 .9rem/1 var(--body);padding:12px 14px;border-radius:8px;border:1px solid var(--brand);background:transparent;color:var(--brand);cursor:pointer}
 footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
+.limits{margin:0;display:grid;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.limits div{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-top:1px solid var(--line)}
+.limits div:first-child{border-top:0}
+.limits dt{color:var(--muted)}
+.limits dd{margin:0;font:500 .95rem/1.5 var(--mono);font-variant-numeric:tabular-nums}
 @media (max-width:820px){
   .hero,.cols{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
@@ -156,10 +161,19 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
         <li><span><strong>Your logo and your prices</strong> on every quote PDF.</span></li>
         <li><span><strong>Renders</strong> of the design, so the customer sees the building, not a parts list.</span></li>
         <li><span><strong>Invite your customers</strong> to their own project. They only ever see your price.</span></li>
-        <li><span><strong>Import CAD (DXF) drawings</strong> and export drawing pages for building permits.</span></li>
+        <li><span><strong>Import CAD (DXF) drawings</strong> into 3D and export CAD drawing sets.</span></li>
       </ul>
       <div style="display:grid;gap:14px;align-content:start">
-        <h3>Who it is for</h3>
+        <h3>Included every month on Dealer Pro</h3>
+        <dl class="limits">
+          <div><dt>Users</dt><dd>3</dd></div>
+          <div><dt>Customers</dt><dd>Unlimited</dd></div>
+          <div><dt>CAD (DXF) imports</dt><dd>10</dd></div>
+          <div><dt>CAD drawing pages</dt><dd>200</dd></div>
+          <div><dt>Renders</dt><dd>Included</dd></div>
+        </dl>
+        <p class="muted" style="font-size:.9rem">Need more in a busy month? Add an extra pack: +10 imports and +200 pages.</p>
+        <h3 style="margin-top:8px">Who it is for</h3>
         <p class="muted">Dealers and resellers who sell log cabins, garden rooms, summerhouses and small wooden houses under their own name, and want to answer an enquiry faster than the shop down the road.</p>
         <h3 style="margin-top:8px">Selling for a factory that already uses IdeasPlanner?</h3>
         <p class="muted">Ask your factory for an invite. You can draw and order with their catalogue at no cost to you.</p>
