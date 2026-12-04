@@ -63,6 +63,20 @@ img{display:block;max-width:100%;height:auto}
 .deliver figcaption{font-size:.92rem;color:var(--muted)}
 .deliver figcaption strong{color:var(--fg);display:block;font-family:var(--display)}
 
+/* stages */
+.stage{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start;padding-block:12px}
+.stage > *{min-width:0}
+.stage + .stage{border-top:1px dashed var(--line);padding-top:28px;margin-top:16px}
+.stage-label{display:grid;gap:8px}
+.stage-label .n{font:500 .8rem/1 var(--mono);color:var(--brand);text-transform:uppercase;letter-spacing:.06em}
+.paper.quote{max-width:340px}
+.stage.after{grid-template-columns:260px 1fr}
+.stage.after > p{grid-column:2}
+.set{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.set figure{margin:0;display:grid;gap:6px;min-width:0}
+.set figure.big{grid-column:span 2;grid-row:span 2}
+.set figcaption{font-size:.85rem;color:var(--muted)}
+
 /* before / after */
 .compare{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .col{border-radius:12px;padding:24px;display:grid;gap:14px;align-content:start}
@@ -107,12 +121,17 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
   .gallery{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:1fr}
   .faq{grid-template-columns:1fr}
+  .stage,.stage.after{grid-template-columns:1fr}
+  .stage.after > p{grid-column:auto}
+  .set{grid-template-columns:1fr 1fr}
 }
 @media (max-width:560px){
   .gallery{grid-template-columns:1fr}
   .deliver{grid-template-columns:1fr}
   .deliver > figure:first-child{grid-column:auto}
   .callouts{grid-template-columns:1fr}
+  .set{grid-template-columns:1fr}
+  .set figure.big{grid-column:auto;grid-row:auto}
   .contact{padding:24px}
 }
 @media (prefers-reduced-motion:no-preference){.btn,.copy{transition:transform .15s}.btn:hover,.copy:hover{transform:translateY(-1px)}}
@@ -176,8 +195,8 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
         <figcaption><strong>Garden room, tiles and gutters</strong><span>5044 × 5044 mm · wall 2295 mm</span></figcaption>
       </figure>
       <figure class="card">
-        <div class="img"><img src="assets/long-cabin.jpg" width="630" height="320" loading="lazy" alt="Long log cabin with a large window"></div>
-        <figcaption><strong>Long cabin</strong><span>7288 × 4288 mm · 18° roof</span></figcaption>
+        <div class="img"><img src="assets/pasca-front.jpg" width="1400" height="526" loading="lazy" alt="Flat-roof insulated house with vertical cladding, four glazed double doors and a terrace"></div>
+        <figcaption><span class="tag-real">Customer project</span><strong>Flat-roof house, insulated, vertical cladding</strong><span>12460 × 8020 mm · 3.64° roof · terrace</span></figcaption>
       </figure>
       <figure class="card">
         <div class="img"><img src="assets/shed-3x3.jpg" width="425" height="330" loading="lazy" alt="Small 3 by 3 metre garden shed with a glazed door"></div>
@@ -189,21 +208,24 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
   <section>
     <div class="head">
       <div class="eyebrow">What your customer receives</div>
-      <h2>A quote that looks like the building, not a parts list</h2>
+      <h2>First a quote that looks like the building. After the order, the full drawing set.</h2>
+      <p class="muted">Below: a quote page, then the real drawing set of a 12.5 × 8 m flat-roof house with insulated walls, vertical cladding and a terrace.</p>
     </div>
-    <div class="deliver">
-      <figure>
-        <img class="paper" src="assets/offer-pdf-page.jpg" width="662" height="880" loading="lazy" alt="Quote PDF page with a 3D view of a garden room and all main dimensions">
-        <figcaption><strong>Quote PDF</strong>3D view with dimensions, your logo and your price.</figcaption>
-      </figure>
-      <figure>
-        <img class="paper" src="assets/tech-plan.jpg" width="860" height="670" loading="lazy" alt="Technical floor plan with wall dimensions, door and window sizes and section lines">
-        <figcaption><strong>Technical plan</strong>Walls, openings and sections, dimensioned in cm.</figcaption>
-      </figure>
-      <figure>
-        <img class="paper" src="assets/app-terrace-price.jpg" width="1400" height="765" loading="lazy" alt="The customer's own project open in the IdeasPlanner editor">
-        <figcaption><strong>Their own project link</strong>Invite the customer in. They change it with you and only see your price.</figcaption>
-      </figure>
+    <div class="stage">
+      <div class="stage-label"><span class="n">Before the order</span><h3>Quote PDF</h3><p class="muted">3D view with all main sizes, your logo and your price. Sent the same day.</p></div>
+      <img class="paper quote" src="assets/offer-pdf-page.jpg" width="662" height="880" loading="lazy" alt="Quote PDF page with a 3D view of a garden room and all main dimensions">
+    </div>
+    <div class="stage after">
+      <div class="stage-label"><span class="n">After the order</span><h3>14-page drawing set</h3><p class="muted">Prepared by the factory's engineers from the planner project, sent back for the customer to approve.</p></div>
+      <div class="set">
+        <figure class="big"><img class="paper" src="assets/pasca-render.jpg" width="1400" height="1121" loading="lazy" alt="Two 3D views of the flat-roof house: front with glazed doors and terrace, back with door and windows"><figcaption>3D views</figcaption></figure>
+        <figure><img class="paper" src="assets/pasca-floor-plan.jpg" width="1400" height="1022" loading="lazy" alt="Ground floor plan with room areas, wall sizes and door swings"><figcaption>Floor plan with room areas</figcaption></figure>
+        <figure><img class="paper" src="assets/pasca-section.jpg" width="1400" height="711" loading="lazy" alt="Section through the house showing insulated roof, walls, floor and heights"><figcaption>Section with insulation and heights</figcaption></figure>
+        <figure><img class="paper" src="assets/pasca-elevations.jpg" width="1400" height="1129" loading="lazy" alt="Front and back elevations with vertical cladding, doors and windows"><figcaption>Elevations</figcaption></figure>
+        <figure><img class="paper" src="assets/pasca-structure.jpg" width="1400" height="871" loading="lazy" alt="Cutaway 3D view of the wall and roof structure"><figcaption>Structure view</figcaption></figure>
+        <figure><img class="paper" src="assets/pasca-door-schedule.jpg" width="1272" height="1663" loading="lazy" alt="Window and door schedule with sizes, glazing, colour and 3D pictures"><figcaption>Window and door schedule</figcaption></figure>
+      </div>
+      <p class="muted" style="font-size:.9rem">The set also has foundation, floor bearer and purlin plans, side elevations and an insulation material list.</p>
     </div>
   </section>
 
