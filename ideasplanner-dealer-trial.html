@@ -33,6 +33,15 @@ img{display:block;max-width:100%;height:auto}
 .btn:focus-visible,.copy:focus-visible,a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
 .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 
+/* flow */
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:none}
+.flow li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;display:grid;gap:10px;align-content:start;position:relative}
+.flow .num{width:36px;height:36px;border-radius:50%;background:var(--brand);color:var(--on-brand);display:grid;place-items:center;font:800 1rem/1 var(--display)}
+.flow li:not(:last-child)::after{content:"";position:absolute;top:42px;right:-20px;width:20px;border-top:2px dashed var(--brand)}
+.wins{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.wins div{background:var(--brand-soft);border-radius:12px;padding:18px 22px;display:grid;gap:4px}
+.wins strong{font-family:var(--display)}
+
 /* hero */
 .hero{padding-block:44px 56px;display:grid;gap:36px}
 .hero-top{display:grid;gap:22px;max-width:760px}
@@ -121,6 +130,8 @@ ul.check li::before{content:"";width:18px;height:18px;margin-top:3px;border-radi
 footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
 
 @media (max-width:900px){
+  .flow,.wins{grid-template-columns:1fr}
+  .flow li::after{display:none}
   .hero-top,.cols,.compare{grid-template-columns:1fr}
   .deliver{grid-template-columns:1fr 1fr}
   .deliver > figure:first-child{grid-column:span 2;max-width:360px}
@@ -137,6 +148,8 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
   .deliver{grid-template-columns:1fr}
   .deliver > figure:first-child{grid-column:auto}
   .callouts{grid-template-columns:1fr}
+  .flow,.wins{grid-template-columns:1fr}
+  .flow li::after{display:none}
   .set{grid-template-columns:1fr}
   .set figure.big{grid-column:auto;grid-row:auto}
   .contact{padding:24px}
@@ -149,8 +162,8 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
     <div class="hero-top">
       <div style="display:grid;gap:18px">
         <div class="eyebrow">IdeasPlanner · for cabin and garden building dealers</div>
-        <h1>Draw it with your customer. Send the priced quote the same day.</h1>
-        <p class="lead">In our trade a quote takes 3–6 working days. In IdeasPlanner you draw the building in 3D, the price updates with every change, and a PDF with your logo goes out while the customer still cares.</p>
+        <h1>Draw it with your customer. Confirm it. Send it to your factory.</h1>
+        <p class="lead">Draw the exact building in minutes, agree it with your customer the same day, and send your factory a complete order. No sketches, no long email threads, no guessing.</p>
       </div>
       <div style="display:grid;gap:16px;justify-items:start">
         <div class="pills">
@@ -177,6 +190,34 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
       </div>
     </figure>
   </header>
+
+  <section id="how">
+    <div class="head">
+      <div class="eyebrow">How it works</div>
+      <h2>Three steps from enquiry to production</h2>
+    </div>
+    <ol class="flow">
+      <li>
+        <span class="num">1</span>
+        <h3>Draw in minutes</h3>
+        <p class="muted">With your customer, on a call or in the shop. Size in millimetres, walls, roof, doors, windows and terrace. The price updates as you draw.</p>
+      </li>
+      <li>
+        <span class="num">2</span>
+        <h3>Confirm with your customer</h3>
+        <p class="muted">Send the quote PDF with the 3D view and your price. The customer approves exactly the building they will get.</p>
+      </li>
+      <li>
+        <span class="num">3</span>
+        <h3>Send it to your factory</h3>
+        <p class="muted">The confirmed project goes to your manufacturer as a complete order, with every size and option. The factory builds what the customer approved.</p>
+      </li>
+    </ol>
+    <div class="wins">
+      <div><strong>For you</strong><span>Faster answers, more closed sales, no mistakes from copying sizes by hand.</span></div>
+      <div><strong>For your factory</strong><span>Complete, exact orders. No hours spent clarifying what the customer meant.</span></div>
+    </div>
+  </section>
 
   <section id="projects">
     <div class="head">
