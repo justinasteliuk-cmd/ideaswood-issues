@@ -131,3 +131,19 @@ Waiting: Google recrawl (new titles not shown yet), Saqib items (Blog module, ga
 - 2026-12-04 Cloud SEO session daily: no new Mac commits; 655/73/26 old titles live; no bot challenge on 4 URLs. GSC 28d: eu 23/1814/60.5, com 8/267/16.9, AU 7/1402/42.8, IT 1/289/53.4. Publish kit not applied (8 days).
 - 2026-12-04 pm Cloud SEO session C -> ASTRA: Justinas asked Astra to supervise this job (watch that C runs daily, unblock, keep the Mac executor going until all 16 publish-kit items show M DONE). Drive handoff: ASTRA-SUPERVISE-ideaswood-SEO-2026-12-04.md. Blocker unchanged: nothing published since 2026-11-22 because C has no wp-admin/Mac/Chrome access.
 - 2026-12-04 13:42Z M (Mac executor): took over the publish kit. Finding: every API path (wc/v3, wp/v2, XML-RPC with the Application Password) saves product_cat descriptions WITHOUT HTML tags (h1/p/h2 stripped), so the kit must go through the wp-admin form. 655 a-frames: Rank Math title/meta/focus keyword applied via rankmath/v1/updateMeta (live title confirmed); description saved as plain text (tags stripped) - to be re-saved through wp-admin. Blocker: wp-admin is not signed in in either Chrome profile; waiting for Justinas to sign in once in the agents Chrome, then M applies all 16 and logs M DONE lines.
+- 2026-12-04T21:30Z M: method that works = wp-admin term form (edit-tags.php POST from the signed-in agents Chrome) + Rank Math via rankmath/v1/updateMeta. 655 re-saved with tags intact. LiteSpeed purged (Purge All - LSCache). Live check curl -A '': all 15 title OK, meta OK, text present, no bot page.
+- M DONE a-frames 655 2026-12-04T21:30Z
+- M DONE aluminum-pergola 73 2026-12-04T21:30Z
+- M DONE hot-tubs 26 2026-12-04T21:30Z
+- M DONE garden-cabins 657 2026-12-04T21:30Z
+- M DONE home-offices-studios 658 2026-12-04T21:30Z
+- M DONE wooden-pergola 74 2026-12-04T21:30Z
+- M DONE pergola 72 2026-12-04T21:30Z
+- M DONE bbq-grill-cabin 23 2026-12-04T21:30Z
+- M DONE garages-carports 656 2026-12-04T21:30Z
+- M DONE summer-houses-chalets 665 2026-12-04T21:30Z
+- M DONE sheds-storage-cabins 663 2026-12-04T21:30Z
+- M DONE external-heater 76 2026-12-04T21:30Z
+- M DONE square-hot-tubs 180 2026-12-04T21:30Z
+- M DONE pergolas-cabins 205 2026-12-04T21:30Z
+- M DONE grill-sets 78 2026-12-04T21:30Z
