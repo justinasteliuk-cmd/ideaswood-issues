@@ -147,3 +147,4 @@ Waiting: Google recrawl (new titles not shown yet), Saqib items (Blog module, ga
 - M DONE square-hot-tubs 180 2026-12-04T21:30Z
 - M DONE pergolas-cabins 205 2026-12-04T21:30Z
 - M DONE grill-sets 78 2026-12-04T21:30Z
+- M DONE planning 18376 2026-12-04T21:31Z (edits 2-8 applied, Last checked set to 4 December 2026 = publish date; new H1 + Rank Math title/meta/focus keyword; LiteSpeed purged; curl -A '': one H1, 1 FAQPage block with 9 questions, no visible [CHECK]/[UNVERIFIED], holiday-let section before the product tables, dateModified 2026-12-04; merged content in seo/fixes/planning-2026-11-24/final-content-applied.html). Publish kit complete: 16/16. Backups of previous term/page content kept by M.
