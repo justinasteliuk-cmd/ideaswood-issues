@@ -1,0 +1,382 @@
+<title>IdeasPlanner Dealer Trial</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: dealer sales sheet — hero with the live editor, gallery of real projects drawn in the planner, what the customer receives, before/after, trial steps, plan contents, FAQ, closing CTA. Tokens follow the IdeasPlanner plan pages. */
+:root{
+  --bg:#F5F7F8; --surface:#FFFFFF; --fg:#14202A; --muted:#5D6B76; --line:#DCE3E8;
+  --brand:#14607A; --brand-soft:#E1EEF3; --pro:#1F7A55; --pro-soft:#E0F1E8; --wood:#9A6B3C; --on-brand:#FFFFFF;
+  --display:"Manrope","Helvetica Neue",Arial,sans-serif;
+  --body:"Inter",-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E151A; --surface:#162027; --fg:#E3EAEE; --muted:#93A2AD; --line:#26343E;
+  --brand:#5FB3CF; --brand-soft:#173441; --pro:#5CC495; --pro-soft:#16352A; --wood:#D19A62; --on-brand:#0E151A; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#0E151A; --surface:#162027; --fg:#E3EAEE; --muted:#93A2AD; --line:#26343E;
+  --brand:#5FB3CF; --brand-soft:#173441; --pro:#5CC495; --pro-soft:#16352A; --wood:#D19A62; --on-brand:#0E151A; color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body)}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:64px;border-top:1px solid var(--line)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.05rem;font-weight:700}
+p{margin:0;max-width:62ch}
+.eyebrow{font:500 .78rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+.muted{color:var(--muted)}
+.head{display:grid;gap:12px;margin-bottom:28px}
+img{display:block;max-width:100%;height:auto}
+.btn{display:inline-block;font:600 1rem/1 var(--body);padding:15px 22px;border-radius:10px;border:0;background:var(--brand);color:var(--on-brand);cursor:pointer;text-decoration:none}
+.btn:focus-visible,.copy:focus-visible,a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+
+/* flow */
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:none}
+.flow li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;display:grid;gap:10px;align-content:start;position:relative}
+.flow .num{width:36px;height:36px;border-radius:50%;background:var(--brand);color:var(--on-brand);display:grid;place-items:center;font:800 1rem/1 var(--display)}
+.flow li:not(:last-child)::after{content:"";position:absolute;top:42px;right:-20px;width:20px;border-top:2px dashed var(--brand)}
+.wins{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.wins div{background:var(--brand-soft);border-radius:12px;padding:18px 22px;display:grid;gap:4px}
+.wins strong{font-family:var(--display)}
+
+/* hero */
+.hero{padding-block:44px 56px;display:grid;gap:36px}
+.hero-top{display:grid;gap:22px;max-width:760px}
+.hero-top > *{min-width:0}
+.lead{font-size:1.15rem;color:var(--muted)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font:500 .85rem/1 var(--body);padding:8px 12px;border-radius:999px;background:var(--pro-soft);color:var(--pro)}
+.screen{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--surface);box-shadow:0 24px 60px -30px rgba(20,32,42,.45)}
+.screen-bar{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.screen-bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.callouts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.callouts div{font-size:.92rem;color:var(--muted);border-top:2px solid var(--brand);padding-top:10px}
+.callouts strong{display:block;color:var(--fg);font-family:var(--display)}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:grid;grid-template-rows:auto auto;align-content:start;margin:0;min-width:0}
+.card .img{background:#FFFFFF;aspect-ratio:4/3;padding:10px}
+.card .img img{width:100%;height:100%;object-fit:contain}
+.card figcaption{padding:12px 14px;display:grid;gap:2px}
+.card figcaption span{font:500 .8rem/1.4 var(--mono);color:var(--muted)}
+.tag-real{font:500 .7rem/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--pro)}
+
+/* deliverables */
+.deliver{display:grid;grid-template-columns:.8fr 1.1fr 1.1fr;gap:20px;align-items:start}
+.deliver > figure{margin:0;display:grid;gap:10px;min-width:0}
+.paper{background:#FFFFFF;border:1px solid var(--line);border-radius:8px;padding:10px;box-shadow:0 10px 30px -22px rgba(20,32,42,.5)}
+.deliver figcaption{font-size:.92rem;color:var(--muted)}
+.deliver figcaption strong{color:var(--fg);display:block;font-family:var(--display)}
+
+/* deliverables */
+.deliver2{display:grid;grid-template-columns:340px 1fr;gap:28px;align-items:start}
+.deliver2 > figure{margin:0;display:grid;gap:10px;min-width:0}
+.deliver2 figcaption{font-size:.92rem;color:var(--muted)}
+.deliver2 figcaption strong{display:block;color:var(--fg);font-family:var(--display)}
+
+/* stages */
+.stage{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start;padding-block:12px}
+.stage > *{min-width:0}
+.stage + .stage{border-top:1px dashed var(--line);padding-top:28px;margin-top:16px}
+.stage-label{display:grid;gap:8px}
+.stage-label .n{font:500 .8rem/1 var(--mono);color:var(--brand);text-transform:uppercase;letter-spacing:.06em}
+.paper.quote{max-width:340px}
+.stage.after{grid-template-columns:260px 1fr}
+.stage.after > p{grid-column:2}
+.set{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.set figure{margin:0;display:grid;gap:6px;min-width:0}
+.set figure.big{grid-column:span 2;grid-row:span 2}
+.set figcaption{font-size:.85rem;color:var(--muted)}
+
+/* before / after */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.col{border-radius:12px;padding:24px;display:grid;gap:14px;align-content:start}
+.col.old{background:var(--surface);border:1px solid var(--line)}
+.col.new{background:var(--brand-soft)}
+.col ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.col .big{font:800 2rem/1 var(--display)}
+.col.new .big{color:var(--brand)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:grid;gap:10px;align-content:start}
+.step .n{font:500 .8rem/1 var(--mono);color:var(--brand)}
+
+/* included */
+.cols{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}
+.cols > *{min-width:0}
+ul.check{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+ul.check li{display:grid;grid-template-columns:22px 1fr;gap:10px}
+ul.check li::before{content:"";width:18px;height:18px;margin-top:3px;border-radius:5px;background:var(--pro-soft);box-shadow:inset 0 0 0 2px var(--pro)}
+.limits{margin:0;display:grid;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.limits div{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-top:1px solid var(--line)}
+.limits div:first-child{border-top:0}
+.limits dt{color:var(--muted)}
+.limits dd{margin:0;font:500 .95rem/1.5 var(--mono);font-variant-numeric:tabular-nums}
+
+/* faq */
+.faq{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 32px}
+.faq div{display:grid;gap:6px}
+
+/* contact */
+.contact{background:var(--brand-soft);border-radius:16px;padding:36px;display:grid;gap:16px}
+.mail{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mail code{font:500 1.05rem/1 var(--mono);background:var(--surface);padding:12px 14px;border-radius:8px;border:1px solid var(--line);user-select:all}
+.copy{font:600 .9rem/1 var(--body);padding:12px 14px;border-radius:8px;border:1px solid var(--brand);background:transparent;color:var(--brand);cursor:pointer}
+footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
+
+@media (max-width:900px){
+  .flow,.wins{grid-template-columns:1fr}
+  .flow li::after{display:none}
+  .hero-top,.cols,.compare{grid-template-columns:1fr}
+  .deliver{grid-template-columns:1fr 1fr}
+  .deliver > figure:first-child{grid-column:span 2;max-width:360px}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .faq{grid-template-columns:1fr}
+  .deliver2{grid-template-columns:1fr}
+  .stage,.stage.after{grid-template-columns:1fr}
+  .stage.after > p{grid-column:auto}
+  .set{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .gallery{grid-template-columns:1fr}
+  .deliver{grid-template-columns:1fr}
+  .deliver > figure:first-child{grid-column:auto}
+  .callouts{grid-template-columns:1fr}
+  .flow,.wins{grid-template-columns:1fr}
+  .flow li::after{display:none}
+  .set{grid-template-columns:1fr}
+  .set figure.big{grid-column:auto;grid-row:auto}
+  .contact{padding:24px}
+}
+@media (prefers-reduced-motion:no-preference){.btn,.copy{transition:transform .15s}.btn:hover,.copy:hover{transform:translateY(-1px)}}
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top">
+      <div style="display:grid;gap:18px">
+        <div class="eyebrow">IdeasPlanner · for cabin and garden building dealers</div>
+        <h1>Draw it with your customer. Confirm it. Send it to your factory.</h1>
+        <p class="lead">Draw the exact building in minutes, agree it with your customer the same day, and send your factory a complete order. No sketches, no long email threads, no guessing.</p>
+      </div>
+      <div style="display:grid;gap:16px;justify-items:start">
+        <div class="pills">
+          <span class="pill">14 days free, everything on</span>
+          <span class="pill">No card</span>
+          <span class="pill">Your logo, your prices</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn" href="#start">Start the 14-day trial</a>
+          <a href="#projects" class="muted">See projects drawn in it ↓</a>
+        </div>
+      </div>
+    </div>
+
+    <figure style="margin:0">
+      <div class="screen">
+        <div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <img src="assets/app-terrace-price.jpg" width="1400" height="765" alt="IdeasPlanner editor showing a 6288 by 4288 mm log cabin with a covered terrace and the price panel on the right">
+      </div>
+      <div class="callouts">
+        <div><strong>Real measurements</strong>Every wall, roof slope and opening in millimetres.</div>
+        <div><strong>Price as you draw</strong>Total price, floor and roof areas update with each change.</div>
+        <div><strong>Order in one click</strong>When the customer says yes, the order goes to the factory.</div>
+      </div>
+    </figure>
+  </header>
+
+  <section id="how">
+    <div class="head">
+      <div class="eyebrow">How it works</div>
+      <h2>Three steps from enquiry to production</h2>
+    </div>
+    <ol class="flow">
+      <li>
+        <span class="num">1</span>
+        <h3>Draw in minutes</h3>
+        <p class="muted">With your customer, on a call or in the shop. Size in millimetres, walls, roof, doors, windows and terrace. The price updates as you draw.</p>
+      </li>
+      <li>
+        <span class="num">2</span>
+        <h3>Confirm with your customer</h3>
+        <p class="muted">Send the quote PDF with the 3D view and your price. The customer approves exactly the building they will get.</p>
+      </li>
+      <li>
+        <span class="num">3</span>
+        <h3>Send it to your factory</h3>
+        <p class="muted">The confirmed project goes to your manufacturer as a complete order, with every size and option. The factory builds what the customer approved.</p>
+      </li>
+    </ol>
+    <div class="wins">
+      <div><strong>For you</strong><span>Faster answers, more closed sales, no mistakes from copying sizes by hand.</span></div>
+      <div><strong>For your factory</strong><span>Complete, exact orders. No hours spent clarifying what the customer meant.</span></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="head">
+      <div class="eyebrow">Drawn in IdeasPlanner</div>
+      <h2>Any shape, any roof, in your customer's colours</h2>
+      <p class="muted">Every picture below was drawn and rendered in IdeasPlanner: gable, hip, pyramid and flat roofs, L shapes, painted windows and doors.</p>
+    </div>
+    <div class="gallery">
+      <figure class="card">
+        <div class="img"><img src="assets/l-shape-hip.jpg" width="1200" height="487" loading="lazy" alt="L-shaped log cabin with a grey shingle hip roof, anthracite window and glazed double door"></div>
+        <figcaption><strong>L-shaped cabin, hip roof</strong><span>Grey shingles · anthracite joinery</span></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="img"><img src="assets/pyramid-roof.jpg" width="1200" height="835" loading="lazy" alt="Square log cabin with a pyramid roof, gutters, anthracite double door and window"></div>
+        <figcaption><strong>Pyramid roof cabin</strong><span>5588 × 5588 mm · gutters · anthracite joinery</span></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="img"><img src="assets/flat-roof-office.jpg" width="1200" height="795" loading="lazy" alt="Flat-roof garden office with anthracite glazed double door and window"></div>
+        <figcaption><strong>Flat-roof garden office</strong><span>3° roof · EPDM · anthracite joinery</span></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="img"><img src="assets/garden-room-gutters.jpg" width="585" height="390" loading="lazy" alt="Garden room with red tiled roof, gutters and downpipes"></div>
+        <figcaption><strong>Garden room, tiles and gutters</strong><span>5044 × 5044 mm · wall 2295 mm</span></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="img"><img src="assets/long-cabin.jpg" width="630" height="320" loading="lazy" alt="Long log cabin with a large window"></div>
+        <figcaption><strong>Long cabin</strong><span>7288 × 4288 mm · 18° roof</span></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="img"><img src="assets/shed-3x3.jpg" width="425" height="330" loading="lazy" alt="Small 3 by 3 metre garden shed with a glazed door"></div>
+        <figcaption><strong>Garden shed</strong><span>3067 × 3050 mm · priced in the editor</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="head">
+      <div class="eyebrow">What your customer receives</div>
+      <h2>A quote that looks like the building, not a parts list</h2>
+    </div>
+    <div class="deliver2">
+      <figure>
+        <img class="paper quote" src="assets/offer-pdf-page.jpg" width="662" height="880" loading="lazy" alt="Quote PDF page with a 3D view of a garden room and all main dimensions">
+        <figcaption><strong>Quote PDF</strong>3D view with all main sizes, your logo and your price. Sent the same day.</figcaption>
+      </figure>
+      <figure>
+        <img class="paper" src="assets/app-terrace-price.jpg" width="1400" height="765" loading="lazy" alt="The customer's own project open in the IdeasPlanner editor">
+        <figcaption><strong>Their own project link</strong>Invite the customer in. They change the design with you and only ever see your price.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="head">
+      <div class="eyebrow">Why dealers switch</div>
+      <h2>The same enquiry, two ways</h2>
+    </div>
+    <div class="compare">
+      <div class="col old">
+        <h3>Today</h3>
+        <div class="big">3–6 days</div>
+        <ol class="muted">
+          <li>Customer sends a sketch or a photo.</li>
+          <li>You ask the factory for a drawing and a price.</li>
+          <li>You add your margin in a spreadsheet.</li>
+          <li>Every change starts the loop again.</li>
+        </ol>
+      </div>
+      <div class="col new">
+        <h3>With IdeasPlanner</h3>
+        <div class="big">Same day</div>
+        <ol>
+          <li>Draw the building with the customer, on a call or in the shop.</li>
+          <li>Your price shows as you draw, margin included.</li>
+          <li>Send the quote PDF with the 3D view.</li>
+          <li>Changes take minutes. Order goes straight to the factory.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="head">
+      <div class="eyebrow">How the trial works</div>
+      <h2>From first login to a sent quote in one afternoon</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">Day 1</span><h3>We open your account</h3><p class="muted">Send your company name and VAT number. You get your own space with your logo.</p></div>
+      <div class="step"><span class="n">Day 1–2</span><h3>Set your prices</h3><p class="muted">Enter your margin once. Every quote shows your customer price, never your buying price.</p></div>
+      <div class="step"><span class="n">Day 2</span><h3>Send a real quote</h3><p class="muted">Take a live enquiry, draw it, and send the PDF the same day. Count how long it took.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cols">
+      <div style="display:grid;gap:20px;align-content:start">
+        <div class="head" style="margin:0">
+          <div class="eyebrow">What you get</div>
+          <h2>Everything is switched on for the 14 days</h2>
+        </div>
+        <ul class="check">
+          <li><span><strong>Draw and configure</strong> cabins, garden rooms and wooden houses: size, wall thickness, roof, dormers, windows, doors, terrace.</span></li>
+          <li><span><strong>Your logo and your prices</strong> on every quote PDF.</span></li>
+          <li><span><strong>Renders</strong> of the design, included.</span></li>
+          <li><span><strong>Invite your customers</strong> to their own project. They only see your price.</span></li>
+        </ul>
+      </div>
+      <div style="display:grid;gap:14px;align-content:start">
+        <h3>Included every month on Dealer Pro</h3>
+        <dl class="limits">
+          <div><dt>Users</dt><dd>3</dd></div>
+          <div><dt>Customers</dt><dd>Unlimited</dd></div>
+          <div><dt>Renders</dt><dd>Included</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="head">
+      <div class="eyebrow">Questions dealers ask</div>
+      <h2>Before you start</h2>
+    </div>
+    <div class="faq">
+      <div><h3>Do I need CAD skills?</h3><p class="muted">No. You pick walls, roof, doors and windows and set sizes in millimetres. The 3D model, price and quote PDF are made for you.</p></div>
+      <div><h3>Will my customer see my buying price?</h3><p class="muted">No. Customers only ever see your price with your margin.</p></div>
+      <div><h3>What happens after 14 days?</h3><p class="muted">Nothing is charged: there is no card on file. If you want to continue, we agree the plan with you.</p></div>
+      <div><h3>I sell for a factory that already uses IdeasPlanner.</h3><p class="muted">Ask your factory for an invite. You can draw and order with their catalogue at no cost to you.</p></div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="contact">
+      <div class="eyebrow">Start the trial</div>
+      <h2>Send us one line and we open your account within one working day</h2>
+      <p>Company name, country and VAT number. One account per company.</p>
+      <div class="mail">
+        <code id="addr">b2b@ideasplanner.com</code>
+        <button class="copy" id="copyBtn" type="button">Copy address</button>
+        <span class="muted" id="copyMsg" aria-live="polite"></span>
+      </div>
+      <p class="muted">Planner: app.ideasplanner.com</p>
+    </div>
+  </section>
+
+  <footer>IdeasPlanner is a configurator for wooden buildings, made in Lithuania. Projects shown were drawn in IdeasPlanner; the customer project is shown without its owner's details.</footer>
+</div>
+
+<script>
+document.getElementById('copyBtn').addEventListener('click', function(){
+  var msg = document.getElementById('copyMsg');
+  var el = document.getElementById('addr');
+  function fallback(){
+    var r = document.createRange(); r.selectNodeContents(el);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    msg.textContent = 'Selected. Press Ctrl+C to copy.';
+  }
+  try {
+    navigator.clipboard.writeText(el.textContent).then(function(){ msg.textContent = 'Copied'; }, fallback);
+  } catch(e){ fallback(); }
+});
+</script>
