@@ -63,6 +63,12 @@ img{display:block;max-width:100%;height:auto}
 .deliver figcaption{font-size:.92rem;color:var(--muted)}
 .deliver figcaption strong{color:var(--fg);display:block;font-family:var(--display)}
 
+/* deliverables */
+.deliver2{display:grid;grid-template-columns:340px 1fr;gap:28px;align-items:start}
+.deliver2 > figure{margin:0;display:grid;gap:10px;min-width:0}
+.deliver2 figcaption{font-size:.92rem;color:var(--muted)}
+.deliver2 figcaption strong{display:block;color:var(--fg);font-family:var(--display)}
+
 /* stages */
 .stage{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start;padding-block:12px}
 .stage > *{min-width:0}
@@ -121,6 +127,7 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
   .gallery{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:1fr}
   .faq{grid-template-columns:1fr}
+  .deliver2{grid-template-columns:1fr}
   .stage,.stage.after{grid-template-columns:1fr}
   .stage.after > p{grid-column:auto}
   .set{grid-template-columns:1fr 1fr}
@@ -196,24 +203,17 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
   <section>
     <div class="head">
       <div class="eyebrow">What your customer receives</div>
-      <h2>First a quote that looks like the building. After the order, the full drawing set.</h2>
-      <p class="muted">Below: a quote page, then the real drawing set of a 12.5 × 8 m flat-roof house with insulated walls, vertical cladding and a terrace.</p>
+      <h2>A quote that looks like the building, not a parts list</h2>
     </div>
-    <div class="stage">
-      <div class="stage-label"><span class="n">Before the order</span><h3>Quote PDF</h3><p class="muted">3D view with all main sizes, your logo and your price. Sent the same day.</p></div>
-      <img class="paper quote" src="assets/offer-pdf-page.jpg" width="662" height="880" loading="lazy" alt="Quote PDF page with a 3D view of a garden room and all main dimensions">
-    </div>
-    <div class="stage after">
-      <div class="stage-label"><span class="n">After the order</span><h3>14-page drawing set</h3><p class="muted">Prepared by the factory's engineers from the planner project, sent back for the customer to approve.</p></div>
-      <div class="set">
-        <figure class="big"><img class="paper" src="assets/pasca-render.jpg" width="1400" height="1121" loading="lazy" alt="Two 3D views of the flat-roof house: front with glazed doors and terrace, back with door and windows"><figcaption>3D views</figcaption></figure>
-        <figure><img class="paper" src="assets/pasca-floor-plan.jpg" width="1400" height="1022" loading="lazy" alt="Ground floor plan with room areas, wall sizes and door swings"><figcaption>Floor plan with room areas</figcaption></figure>
-        <figure><img class="paper" src="assets/pasca-section.jpg" width="1400" height="711" loading="lazy" alt="Section through the house showing insulated roof, walls, floor and heights"><figcaption>Section with insulation and heights</figcaption></figure>
-        <figure><img class="paper" src="assets/pasca-elevations.jpg" width="1400" height="1129" loading="lazy" alt="Front and back elevations with vertical cladding, doors and windows"><figcaption>Elevations</figcaption></figure>
-        <figure><img class="paper" src="assets/pasca-structure.jpg" width="1400" height="871" loading="lazy" alt="Cutaway 3D view of the wall and roof structure"><figcaption>Structure view</figcaption></figure>
-        <figure><img class="paper" src="assets/pasca-door-schedule.jpg" width="1272" height="1663" loading="lazy" alt="Window and door schedule with sizes, glazing, colour and 3D pictures"><figcaption>Window and door schedule</figcaption></figure>
-      </div>
-      <p class="muted" style="font-size:.9rem">The set also has foundation, floor bearer and purlin plans, side elevations and an insulation material list.</p>
+    <div class="deliver2">
+      <figure>
+        <img class="paper quote" src="assets/offer-pdf-page.jpg" width="662" height="880" loading="lazy" alt="Quote PDF page with a 3D view of a garden room and all main dimensions">
+        <figcaption><strong>Quote PDF</strong>3D view with all main sizes, your logo and your price. Sent the same day.</figcaption>
+      </figure>
+      <figure>
+        <img class="paper" src="assets/app-terrace-price.jpg" width="1400" height="765" loading="lazy" alt="The customer's own project open in the IdeasPlanner editor">
+        <figcaption><strong>Their own project link</strong>Invite the customer in. They change the design with you and only ever see your price.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -239,7 +239,7 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
         <ol>
           <li>Draw the building with the customer, on a call or in the shop.</li>
           <li>Your price shows as you draw, margin included.</li>
-          <li>Send the PDF with 3D view and plan.</li>
+          <li>Send the quote PDF with the 3D view.</li>
           <li>Changes take minutes. Order goes straight to the factory.</li>
         </ol>
       </div>
@@ -293,7 +293,7 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
       <h2>Before you start</h2>
     </div>
     <div class="faq">
-      <div><h3>Do I need CAD skills?</h3><p class="muted">No. You pick walls, roof, doors and windows and set sizes in millimetres. The drawings are made for you.</p></div>
+      <div><h3>Do I need CAD skills?</h3><p class="muted">No. You pick walls, roof, doors and windows and set sizes in millimetres. The 3D model, price and quote PDF are made for you.</p></div>
       <div><h3>Will my customer see my buying price?</h3><p class="muted">No. Customers only ever see your price with your margin.</p></div>
       <div><h3>What happens after 14 days?</h3><p class="muted">Nothing is charged: there is no card on file. If you want to continue, we agree the plan with you.</p></div>
       <div><h3>I sell for a factory that already uses IdeasPlanner.</h3><p class="muted">Ask your factory for an invite. You can draw and order with their catalogue at no cost to you.</p></div>
