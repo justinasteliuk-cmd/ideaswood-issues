@@ -1,0 +1,17 @@
+Category: Insulated wooden houses (term ID 659)
+URL: https://ideaswood.eu/product-category/insulated-wooden-houses/
+Paste into: Rank Math box on the term edit screen (SEO Title / Description). Focus keyword: insulated log cabin
+Secondary: insulated wooden house kit, year-round log cabin, four season garden room (the last two are not claimed in the text, see README)
+Template: default WooCommerce archive (no et-tb-has-body, checked 2026-12-05 by curl): H1 line first, then intro, then <!--iw-below-->, then guide.
+H1 line to keep at the top of the description (this page has no other H1, see README):
+<h1>Insulated log cabins and wooden house kits</h1>
+
+LIVE NOW (2026-12-05)
+Title: Wooden House Kits – Insulated Timber Homes | IdeasWood
+Meta:  Insulated wooden house kits and residential log homes, with plans and delivery across Europe, the UK and Ireland.
+
+NEW
+Title: Insulated Log Cabin Kits – Wooden House Kits | IdeasWood
+Meta:  Insulated log cabin kits: seven wooden houses from 35.42 to 61.54 m² inside, all with 44 mm log walls. Delivered to the UK, Ireland and Europe.
+
+[CHECK] insulation thickness, material and performance are not stated in the text (see README).
