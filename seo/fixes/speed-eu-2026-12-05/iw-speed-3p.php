@@ -115,3 +115,11 @@ add_action('woocommerce_before_shop_loop', function () {
         echo '<h1 class="iw-shop-h1" style="font-size:32px;margin:0 0 16px">Wooden Garden Buildings: All Products</h1>';
     }
 }, 5);
+
+/* 4) Product rich result: Rank Math outputs no brand (Google Merchant listings warning). Our own brand only. */
+add_filter('rank_math/snippet/rich_snippet_product_entity', function ($entity) {
+    if (empty($entity['brand'])) {
+        $entity['brand'] = array('@type' => 'Brand', 'name' => 'IdeasWood');
+    }
+    return $entity;
+});
