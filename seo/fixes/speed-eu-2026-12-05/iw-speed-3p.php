@@ -108,3 +108,10 @@ add_action('wp', function () {
         }
     }
 }, 99);
+
+/* 3) /shop/ had no H1 (Divi hides the WooCommerce archive title and the shop has no Theme Builder body). */
+add_action('woocommerce_before_shop_loop', function () {
+    if (function_exists('is_shop') && is_shop() && !is_paged()) {
+        echo '<h1 class="iw-shop-h1" style="font-size:32px;margin:0 0 16px">Wooden Garden Buildings: All Products</h1>';
+    }
+}, 5);
