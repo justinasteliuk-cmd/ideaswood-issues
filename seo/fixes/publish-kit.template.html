@@ -45,7 +45,7 @@ pre.small{white-space:pre-wrap;font:12px/1.5 var(--mono);background:var(--code);
 footer{margin-top:28px;color:var(--mute);font-size:13px}
 </style>
 <div class="wrap">
-<h1>Publikavimo rinkinys: 15 kategorijų ir planavimo gidas</h1>
+<h1>Publikavimo rinkinys</h1>
 <p class="lede">Visi tekstai jau parašyti ir patikrinti. Kiekvienai kategorijai čia surinkta tiksliai ta tvarka, kuria juos reikia įklijuoti į wp-admin. Atidaryk kortelę, spausk Copy, įklijuok, pažymėk „Paskelbta“. Eilė pagal naudą Google paieškai.</p>
 <div class="bar"><span class="count" id="count">0 / 16</span><div class="meter"><i id="meter"></i></div><span class="meta" id="pct">0%</span></div>
 <div class="note"><b>Svarbu:</b> aprašą įklijuok tik į <b>Text</b> skirtuką (ne Visual), kitaip WordPress nuvalys antraštes. Po „Update“ atidaryk puslapį privačiame lange ir išvalyk LiteSpeed talpyklą. Kategorijų, kurios rodo H1 iš aprašo, tvarka kitokia nei sauna: tai nurodyta kiekvienoje kortelėje.</div>
@@ -87,7 +87,7 @@ function card(it,n){
   return `<details class="card" id="c-${it.key}"><summary><span class="rank">${n}</span><h2>${esc(it.name)}</h2><span class="pill">${it.kind==='cat'?'term '+it.id:'page '+it.id}</span><span class="pill ${done?'done':''}" id="s-${it.key}">${done?'paskelbta':'laukia'}</span></summary><div class="body">${inner}
   <div class="row"><button type="button" class="ghost" data-done="${it.key}">${done?'Atžymėti':'Pažymėti kaip paskelbtą'}</button></div></div></details>`;
 }
-const all=[...D.items,D.planning];
+const all=D.planning?[...D.items,D.planning]:[...D.items];
 document.getElementById('list').innerHTML=all.map((it,i)=>card(it,i+1)).join('');
 function upd(){
   const n=all.filter(it=>LS.get('iwkit-'+it.key)==='1').length;
