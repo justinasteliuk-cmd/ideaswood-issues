@@ -72,6 +72,11 @@ Patikra: kaip runbook §4, plius:
 
 ### 5. Paveikslėliai ir renderių kilmė (runbook §8), tada kliento patogumai (§5 sąrašas)
 
+## Justino sprendimai 2026-12-07 (vykdyti prieš viską kita)
+- **AMR Log Cabins (6 užsakymai) ir BM wood (C-43326):** užsakymai jau išvykę. Lapuose AMR `ORDERS` statusai nustatyti į `Shipped`, BM wood jau `Delivered`. Registre perkelti į `shipped`/`delivered` **be jokių pranešimų klientui** (išjungti statuso laiškus šiam perkėlimui; nesiųsti nei „avansas gautas", nei „išsiųsta"). Neliesti avanso trigerio logikos šiems užsakymams: įrašyti kaip istorinius.
+- **LH Plan+Bau (Haus Elisabeth Carsten Eckert, €79 477):** klientas atsisakė, prekė IdeasWood sandėlyje (mūsų turtas) iki pardavimo. Lape statusas: „IW stock – client cancelled…". Registre: užsakymą atšaukti (`cancelled`) arba perkelti į sandėlio atsargas, **neskaičiuoti** į aktyvius klientų užsakymus ar pajamas. **Prisijungimo LH Plan+Bau nekurti** (naujas sąrašas: `clients-2026-12-07.json` Drive, 6 klientai).
+- Prisijungimai: BM wood pirmas (testas), tada likę penki. Atnaujintas `clients-2026-12-07.json` jau be LH.
+
 ## Laukia Justino sprendimų (blokuoja „ask price“)
 Iš `TRUKSTAMOS-SAVIKAINOS.md`: koeficientai **sauna cabins, square sauna, PVC, elektriniai kaitintuvai container (1,50 ar 1,30)**,
 taip pat vandens filtro savikaina (truck 195 / container 150, kuri teisinga). Tai 5 skaičiai, jie atrakina prekes, kurias partneriai jau mato.
