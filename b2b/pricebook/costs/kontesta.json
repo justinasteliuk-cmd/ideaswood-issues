@@ -287,7 +287,7 @@
           "median": 1.129
         }
       },
-      "confidence": "high for pergola frames/wall-mounted/sliding (exact constant ratio 1.1304 across 18 rows, same product and size); medium for fully glazed (ratio drifts 1.162-1.169, client prices likely from slightly different cost base); medium-low for windows/doors (1.08-1.30)",
+      "confidence": "high for pergola frames/wall-mounted/sliding (exact constant ratio 1.1304 across 18 rows, same product and size); medium for fully glazed (ratio drifts 1.162-1.169, client prices likely from slightly different cost base); medium-low for windows/doors (1.084-1.136)",
       "notes": [
         "costNetEur = Kontesta 'GAMYBOS KAINA' / 'PILNA GAMYBOS KAINA' column (production cost) on tab 'Pergola 1.2', EUR, excl. VAT. Header says 'PRICE in EUR, EXW, EXCL, VAT' for the supplier price column.",
         "The tab also has a column 'ANTKAINIS' = 1.2 and a 'PRICE EXW' column = cost x 1.2 (kontestaListExwEur on each wall/pergola item). Client price is BELOW that list price (client/list = 0.942), so it is unclear whether Ideas pays the production cost or cost x 1.2. If Ideas actually pays cost x 1.2, the implied factor over what Ideas pays is 0.942 (below 1), which would be a loss; owner must confirm which figure is the true savikaina.",
