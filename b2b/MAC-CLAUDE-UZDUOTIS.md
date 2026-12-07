@@ -79,3 +79,10 @@ Patikra: kaip runbook §4, plius:
 
 ## Justino sprendimai dėl kainų (2026-12-07, atrakina „ask price")
 Faile `pricebook/coefficients.json`: sauna cabins ir square sauna 1,20 truck / 1,25 container; PVC 1,25; elektriniai kaitintuvai (container) **1,30**; vandens filtro savikaina **195** (truck ir container). Taikyti per `partnerPrice()`, tada paleisti palyginimo testą su lapais (runbook §3 b–e). Kategorijos be savikainos (termo mediena, PVC kainynas, WD, ALU pergolos, baldai, insulation, akriliniai įdėklai) lieka „ask price", kol Justinas atsiųs tiekėjų kainynus.
+
+## Savikainų radiniai 2026-12-07 (`pricebook/costs/*.json`)
+- **Termo mediena:** savikaina rasta (`suppliers.json`, tiekėjo katalogas LT.pdf, be PVM, FCA LT): 17 €/m² (19 mm), 21 €/m² (26/32 mm ir T-TR), lentjuostės 1000/800 €/m³. Kliento lapas = savikaina × 1,17 iki cento, tad 1,17 jau įskaičiuotas. Neįkainoti profiliai lieka „on request".
+- **ALU pergolos (Kontesta, `kontesta.json`):** savikaina rasta; koeficientas rėmams/stumdomoms 1,1304, pilnai stiklintoms 1,165. **Laukia Justino patvirtinimo:** ar tikroji savikaina yra gamybos kaina ar ×1,2 („PRICE EXW"); jei ×1,2, marža neigiama.
+- **WD langai/durys (Janolex):** 5 PremiumPlus 68 mm langų dydžiai sutampa, koef. ~1,20. Patikrinti su Janolex, ar „wholesale" yra savikaina ar ×1,3.
+- **Šiltinimas:** `insulation.json`. Trūksta standartinių projektų eksporto iš ideasplanner /admin (modelis, storis, plotas).
+- Vis dar be savikainos: PVC, sodo baldai, pavilionai, BBQ, camping pods, hot tub įdėklai, laiptai/extras.
