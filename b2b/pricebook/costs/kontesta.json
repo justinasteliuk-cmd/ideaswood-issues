@@ -1,0 +1,311 @@
+{
+  "source": "Google Sheet 'Kontesta-Ideas info + kainos' (id 1hN_Ckq3ewle-_3zt22vJjJs4HfNzAaMBm-2TGdLRPsY), tab 'Pergola 1.2' (prices updated 2025-02-01; file last modified 2025-11-21), compared with client sheet 'AMR Log Cabins' (id 1f4hXMOYxFUBgMoyuMN2FXmBGjw_1Hq7u5_823Rhb-gw) tab 'Pergola ALU'",
+  "date": "2026-12-07",
+  "categories": {
+    "Pergola ALU": {
+      "items": [
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted 3.5x4 m",
+          "costNetEur": 1932,
+          "clientPriceEur": 2184,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 2318.4
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted 3.5x5 m",
+          "costNetEur": 2415,
+          "clientPriceEur": 2730,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 2898
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted 3.5x6 m",
+          "costNetEur": 2898,
+          "clientPriceEur": 3276,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 3477.6
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted 4x4 m",
+          "costNetEur": 2208,
+          "clientPriceEur": 2496,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 2649.6
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted 4x5 m",
+          "costNetEur": 2760,
+          "clientPriceEur": 3120,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 3312
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted 4x6 m",
+          "costNetEur": 3312,
+          "clientPriceEur": 3744,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 3974.4
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted closed (sliding) 3.5x4 m",
+          "costNetEur": 4278,
+          "clientPriceEur": 4836,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 5133.6
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted closed (sliding) 3.5x5 m",
+          "costNetEur": 4945,
+          "clientPriceEur": 5590,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 5934
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted closed (sliding) 3.5x6 m",
+          "costNetEur": 5612,
+          "clientPriceEur": 6344,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 6734.4
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted closed (sliding) 4x4 m",
+          "costNetEur": 4784,
+          "clientPriceEur": 5408,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 5740.8
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted closed (sliding) 4x5 m",
+          "costNetEur": 5520,
+          "clientPriceEur": 6240,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 6624
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wall mounted closed (sliding) 4x6 m",
+          "costNetEur": 6256,
+          "clientPriceEur": 7072,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 7507.2
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (fully glazed sliding) 3x4 m",
+          "costNetEur": 5080,
+          "clientPriceEur": 5902,
+          "impliedFactor": 1.1618,
+          "kontestaListExwEur": 6096
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (fully glazed sliding) 3x5 m",
+          "costNetEur": 6005,
+          "clientPriceEur": 6988,
+          "impliedFactor": 1.1637,
+          "kontestaListExwEur": 7206
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (fully glazed sliding) 3x6 m",
+          "costNetEur": 6930,
+          "clientPriceEur": 8073,
+          "impliedFactor": 1.1649,
+          "kontestaListExwEur": 8316
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (fully glazed sliding) 4x4 m",
+          "costNetEur": 6160,
+          "clientPriceEur": 7176,
+          "impliedFactor": 1.1649,
+          "kontestaListExwEur": 7392
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (fully glazed sliding) 4x5 m",
+          "costNetEur": 7240,
+          "clientPriceEur": 8450,
+          "impliedFactor": 1.1671,
+          "kontestaListExwEur": 8688
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (fully glazed sliding) 4x6 m",
+          "costNetEur": 8320,
+          "clientPriceEur": 9724,
+          "impliedFactor": 1.1687,
+          "kontestaListExwEur": 9984
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (frame only) 3x4 m",
+          "costNetEur": 1656,
+          "clientPriceEur": 1872,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 1987.2
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (frame only) 3x5 m",
+          "costNetEur": 2070,
+          "clientPriceEur": 2340,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 2484
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (frame only) 3x6 m",
+          "costNetEur": 2484,
+          "clientPriceEur": 2808,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 2980.8
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (frame only) 4x4 m",
+          "costNetEur": 2208,
+          "clientPriceEur": 2496,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 2649.6
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (frame only) 4x5 m",
+          "costNetEur": 2760,
+          "clientPriceEur": 3120,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 3312
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Square free stand (frame only) 4x6 m",
+          "costNetEur": 3312,
+          "clientPriceEur": 3744,
+          "impliedFactor": 1.1304,
+          "kontestaListExwEur": 3974.4
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Not opening window (tempered glass)",
+          "costNetEur": 202.4,
+          "clientPriceEur": 229,
+          "impliedFactor": 1.1314
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Sliding door 2x2.2 (tempered glass)",
+          "costNetEur": 404.8,
+          "clientPriceEur": 458,
+          "impliedFactor": 1.1314
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Sliding door 3x2.2 (tempered glass)",
+          "costNetEur": 607.2,
+          "clientPriceEur": 686,
+          "impliedFactor": 1.1298
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Sliding door 4x2.2 (tempered glass)",
+          "costNetEur": 809.6,
+          "clientPriceEur": 915,
+          "impliedFactor": 1.1302
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Not opening window (double glass)",
+          "costNetEur": 266.2,
+          "clientPriceEur": 300,
+          "impliedFactor": 1.127
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Sliding door 2x2.2 (double glass)",
+          "costNetEur": 532.4,
+          "clientPriceEur": 601,
+          "impliedFactor": 1.1289
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Sliding door 3x2.2 (double glass)",
+          "costNetEur": 798.6,
+          "clientPriceEur": 901,
+          "impliedFactor": 1.1282
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Sliding door 4x2.2 (double glass)",
+          "costNetEur": 1064.8,
+          "clientPriceEur": 1201,
+          "impliedFactor": 1.1279
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Opening door 1x2.2 (alu cold profile)",
+          "costNetEur": 515,
+          "clientPriceEur": 585,
+          "impliedFactor": 1.1359
+        },
+        {
+          "sku": null,
+          "name": "Pergola ALU Wood wall for pergola 3x2.2",
+          "costNetEur": 238,
+          "clientPriceEur": 258,
+          "impliedFactor": 1.084
+        }
+      ],
+      "typicalFactor": {
+        "frameAndSlidingWallMounted": 1.1304,
+        "fullyGlazedFreeStand": 1.165,
+        "windowsDoors": 1.129
+      },
+      "factorSpread": {
+        "wallMountedAndFrameOnly_18rows": "1.1304 exactly (all identical)",
+        "fullyGlazed": {
+          "n": 6,
+          "min": 1.162,
+          "max": 1.169,
+          "median": 1.165
+        },
+        "windowsDoors": {
+          "n": 10,
+          "min": 1.084,
+          "max": 1.136,
+          "median": 1.129
+        }
+      },
+      "confidence": "high for pergola frames/wall-mounted/sliding (exact constant ratio 1.1304 across 18 rows, same product and size); medium for fully glazed (ratio drifts 1.162-1.169, client prices likely from slightly different cost base); medium-low for windows/doors (1.084-1.136)",
+      "notes": [
+        "costNetEur = Kontesta 'GAMYBOS KAINA' / 'PILNA GAMYBOS KAINA' column (production cost) on tab 'Pergola 1.2', EUR, excl. VAT. Header says 'PRICE in EUR, EXW, EXCL, VAT' for the supplier price column.",
+        "The tab also has a column 'ANTKAINIS' = 1.2 and a 'PRICE EXW' column = cost x 1.2 (kontestaListExwEur on each wall/pergola item). Client price is BELOW that list price (client/list = 0.942), so it is unclear whether Ideas pays the production cost or cost x 1.2. If Ideas actually pays cost x 1.2, the implied factor over what Ideas pays is 0.942 (below 1), which would be a loss; owner must confirm which figure is the true savikaina.",
+        "Window/door cost = 'Produkto kaina' columns (m2 rate x area, tempered glass vs double-glazed package); Opening door 1x2.2 uses 515 (tempered) -> 585 client; double-glass opening door 500 -> 650 (factor 1.30) is listed in unmatched/ambiguous, not used.",
+        "Pergola SKUs are not present in either sheet (product code column empty); sku=null, match by name+size."
+      ]
+    }
+  },
+  "unmatched": [
+    "Pergola WOOD: no cost in Kontesta file (tab 'PERGOLA WOOD' exists only in client sheet).",
+    "Garden furniture (client prices are EUR/carton, Art. Nr. 10017 etc.): no costs in Kontesta file; different supplier.",
+    "Pavilions (P92001 4252, P10001 4262): no costs in Kontesta file.",
+    "BBQ sets (STBBQ6C 852, STBBQ8C 960, LXBBQ 1272) and accessories: no costs in Kontesta file.",
+    "Camping pods: no costs in Kontesta file.",
+    "Hot tub acrylic inserts: not in Kontesta file.",
+    "Opening door 1x2.2 double-glass variant: cost 500 vs client 650 (1.30) - sheet columns look inconsistent, left out.",
+    "Kontesta tab 'Gaminiu kainos' (2024 production prices, some 'su PVM' = incl. VAT, in aluminium pergola sizes 3.5x4 etc.: wall mounted 1540 polycarbonate) is an older price set, gross/VAT-ambiguous, does not match the 2025 'Pergola 1.2' costs (e.g. 3.5x4 wall mounted 1540 vs 1932) - not used.",
+    "Tab 'Standard alu windows/doors' (44mm wall windows/doors, gaminio kaina with Ideas antkainis 1.2): costs for log-cabin windows/doors, no matching client sheet read; not matched.",
+    "Drive: folder 123hLGHrXAxsywvzvkMFM-85xfyZaQaJR is empty; folder 113tvgeMGbDpgVoTovvQVMTjeQAAGMaFB holds only the spreadsheet, 'Standard win:door.xlx.xls' (2024, not opened) and 6 jpg images. 'Copy of Kontesta-Ideas info + kainos' (id 1Wpro9P7RiX3HLsDOR7qlqBsG1nAttBut93jx78Z4HUE, 2024) exists elsewhere, not read."
+  ]
+}

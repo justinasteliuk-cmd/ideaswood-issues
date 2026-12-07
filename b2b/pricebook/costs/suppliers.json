@@ -1,0 +1,57 @@
+{
+  "source": "Google Drive + client sheet 08 AMR Log Cabins IE (truck) 1f4hXMOYxFUBgMoyuMN2FXmBGjw_1Hq7u5_823Rhb-gw (read only)",
+  "date": "2026-12-07",
+  "categories": {
+    "Thermowood": {
+      "supplier": "Unnamed thermo-wood producer (offer titled 'Termo medienos Pavyzdziai'; supplier name not in file; terms FCA Lithuania)",
+      "sourceFile": "Tiekejo katalogas ir kainos (LT).pdf, Drive id 1--6uQZ8OZHzmvrmXwJqeuSz-ttTWaiNE; profile/width map: Tiekejo gaminiu sarasas su dengiamais plociais.xlsx, id 1JgaFEezA1mY6dB_CjezLbC-9PEUuJro1 (prices blank there)",
+      "terms": "net EUR, excl. VAT, FCA (Lithuania), not delivered",
+      "items": [
+        {"code": "T-LDA/T-LDB/T-LDB_Z/T-SHP/T-Double (clad, 19 mm)", "tw": "TW-01,02,03,04,07,13", "costEurPerM2Board": 17.00, "clientBoardPrice": 19.89, "factor": 1.17},
+        {"code": "T-Triple 26/32x142", "tw": "TW-09,10", "costEurPerM2Board": 21.00, "clientBoardPrice": 24.57, "factor": 1.17},
+        {"code": "T-TR terrace 26x117/140", "tw": "TW-16", "costEurPerM2Board": 21.00, "clientBoardPrice": 24.57, "factor": 1.17},
+        {"code": "T-PB 42x68", "tw": "TW-17", "costEurPerM3": 1000, "clientPerLm": 3.34, "factor": 1.17},
+        {"code": "T-PB 42x92/117/140", "tw": "TW-17", "costEurPerM3": 800, "clientPerLm": "3.62/4.60/5.50", "factor": 1.17},
+        {"code": "T-MPN 42x94 stave", "tw": "TW-15", "costEurPerM3": 800, "clientBoardPrice": 39.31, "factor": 1.17}
+      ],
+      "typicalFactor": 1.17,
+      "confidence": "high",
+      "notes": "Client EUR/m2 WALL = cost x 1.17 x (board width / cover width), e.g. 17.00*1.17=19.89; 19.89*117/107=21.75 (TW-01 117), *140/130=21.42, TW-04 92/82 -> 22.31. Verified to the cent on all priced rows. Client sheet therefore already embeds 1.17 (is that the intended partner coefficient or a legacy sell price? owner to decide). Supplier offer has no price for T-Rhombus, T-Double rhombus, T-Double_DK, T-Triple_WP/DK, T-LDB_U (20x142), 26x92 deck, 42x42: those stay 'on request'. Offer date not stated in file."
+    },
+    "Wooden windows/doors WD (PremiumPlus 68 mm, unpainted)": {
+      "supplier": "Janolex (wholesale from ideasplanner.com admin panel, captured 2026-10-25 price list)",
+      "sourceFile": "Doleta-vs-Janolex-PP-HQ-langai-durys-2026-11-30.xlsx, id 1TgaiIcpvF_JlQ9kFUGN8OxOckzPRXMUj; JANOLEX-WHOLESALE.md id 1j1-1Mwde_sWYTIuQHYBvs1H8ZnuCqnbv",
+      "terms": "net EUR, VAT field 0 (inferred net), EXW",
+      "items": [
+        {"id": "SW-1 500x520", "cost": 105, "clientPP68": 126, "factor": 1.20},
+        {"id": "SW-4 700x920", "cost": 120, "clientPP68": 144, "factor": 1.20},
+        {"id": "SW-5 700x1430", "cost": 187, "clientPP68": 224, "factor": 1.198},
+        {"id": "SW-7 850x1980", "cost": 281, "clientPP68": 338, "factor": 1.203},
+        {"id": "DW-1 1300x920", "cost": 216, "clientPP68": 260, "factor": 1.204}
+      ],
+      "typicalFactor": 1.20,
+      "confidence": "medium",
+      "notes": "Only 5 PP 68 mm window sizes match the client WD tab exactly (dimension-matched). Economy 28/44 mm and Premium doors not verified against any cost file. Caveat: the Doleta comparison note says 'ideasplanner wholesale = Janolex savikaina x1.3' while JANOLEX-WHOLESALE.md says wholesale IS the cost; the two statements conflict, verify with Janolex. Separate alternative: Doleta offer TN-8818 (2026-11-30, EXW, net, valid 30 days, 8-12 weeks), -30% total 34,629 EUR for 88.78 m2 vs Janolex PP painted 24,133 EUR (Doleta +43%); different spec (78 mm, painted 2xRAL, glazing wording unclear) so not usable as the WD sheet cost."
+    },
+    "Log cabin extras / wood (insulation beams, boards, stairs)": {
+      "supplier": "Janolex ('Darbinis extras')",
+      "sourceFile": "TRUKSTAMOS-SAVIKAINOS.md id 1XPxRuzSqFA89hNo_X2vTij_or20Kz9zF; client tabs 'Log Cabin extras 2026' and 'Pricelist wood & extras'",
+      "terms": "unknown",
+      "items": [
+        {"item": "Insulation beams", "listA_eur_m3": "555 / 481 (few pcs / pallet)", "listB_eur_m3": "739 / 640"},
+        {"item": "Roof/floor/terrace boards, beams, trims", "listB_eur_m3": "739 / 640"},
+        {"item": "Stairs", "clientEur": "Ladder 124, Space Saver 1231, Straight 1846, L 2831 (no cost found)"}
+      ],
+      "typicalFactor": null,
+      "confidence": "low",
+      "notes": "No Janolex cost document for extras found in Drive. 739/640 vs 555/481 differs by about 1.33 and the earlier note says master 739/640 'x1.15', but it is not stated whether 739/640 is cost or already sell. Not usable as cost without Janolex confirmation. Insulation kits, OSB, membranes, roof covers: no cost source found."
+    }
+  },
+  "stillMissing": [
+    "Thermowood supplier name and offer date; profiles not in the offer (rhombus, double deep, triple WP/DK, 20x142 half lap, 26x92 deck, 42x42)",
+    "WD cost for Economy 28/44 mm, Premium doors, other PP sizes; resolution of Janolex wholesale=cost vs cost x1.3",
+    "PVC windows/doors: no offer or price list found in Drive",
+    "Pergola ALU: no supplier offer found (client tab has dimensions only)",
+    "Log cabin extras, insulation kits, roof covers, stairs: no authoritative cost"
+  ]
+}

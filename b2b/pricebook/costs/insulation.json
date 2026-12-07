@@ -1,0 +1,28 @@
+{
+  "source": "ideasplanner repo (read-only): backend/models/{Roof,Floor,Wall}Insulation.js, backend/utils/cabinPricingRuleFields.js (galanisDefault rates, INSULATION_THICKNESS_FAMILIES), backend/models/Project.js (standard:Boolean flag). Sheet 1f4hXMOYxFUBgMoyuMN2FXmBGjw_1Hq7u5_823Rhb-gw tabs 'Log Cabin extras 2026' and 'Log Cabin 2026 09 17'.",
+  "date": "2026-12-07",
+  "models": [],
+  "perModelDataFound": false,
+  "catalogUnitPricesEurM2_galanisDefault": {
+    "roof": {"50": 22.849, "100": 28.0357, "150": 33.2224, "200": 38.4172},
+    "floor": {"50": 9.8871, "100": 22.7427, "150": 28.6797},
+    "wall": {"50": 33.7419, "100": 39.4562, "150": 45.1705, "200": 50.8766},
+    "floorFixedChargeEur": 21.11,
+    "wallFixedChargeEur": 0
+  },
+  "sheetKitPricesEurM2": {
+    "roof": {"10cm": 34, "10cm_noRockwool": 28, "20cm": 47, "20cm_noRockwool": 36},
+    "floor": {"5cm": 13, "5cm_noRockwool": 8, "10cm": 28, "10cm_noRockwool": 23},
+    "wall": {"10cm": 48, "10cm_noRockwool": 42, "20cm": 60, "20cm_noRockwool": 51}
+  },
+  "indicativeFactorsSheetOverGalanisDefault_NOT_SURE_MATCH": {
+    "roof10": 1.213, "roof20": 1.223, "floor5": 1.315, "floor10": 1.231, "wall10": 1.216, "wall20": 1.179
+  },
+  "unitCostsMissing": [
+    "Per-model insulation composition (which of roof/floor/wall insulated, thickness, m2) for each standard cabin: stored in DB Project documents with standard:true (production DB, not accessible/allowed), not in repo files",
+    "Per-model roof, floor and wall areas in m2 (derived from DB project geometry)",
+    "Real supplier cost (net EUR) per m2 per thickness: repo values are planner defaults (galanisDefault, sell-side reference), not confirmed purchase cost",
+    "Rockwool pack cost, OSB, membranes, insulation beams (sheet lists sell prices only)"
+  ],
+  "notes": "Admin defines insulation as catalog items (thickness, unit m2, unitPriceExcVAT, per-tenant pricingConfig) plus global rates; no per-package/per-model cost exists in code or seeds. Standard cabins are Project records flagged standard:true; their insulation selections live in the DB. Proposed formula: costNetEur = roofM2*roofRate[thk] + floorM2*floorRate[thk] + floorFixedCharge(21.11 if floor insulated) + wallM2*wallRate[thk] + wallFixedCharge, then impliedFactor = sheet kit price / unit cost. The sheet 'Log Cabin 2026 09 17' lists cabin prices only (Standard Economy / Premium, wall 28-68mm), no insulation split, so no sheetPriceEur per model is derivable. Next step: export standard projects' insulation fields via an approved admin export or dev_db."
+}
