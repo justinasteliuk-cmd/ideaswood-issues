@@ -42,6 +42,11 @@ img{display:block;max-width:100%;height:auto}
 .wins div{background:var(--brand-soft);border-radius:12px;padding:18px 22px;display:grid;gap:4px}
 .wins strong{font-family:var(--display)}
 
+/* pdf pages */
+.pages{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pages figure{margin:0;display:grid;gap:8px;min-width:0}
+.pages figcaption{font-size:.88rem;color:var(--muted)}
+
 /* strip, offer, calc */
 .strip{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
 .strip li{margin:0;display:grid;gap:8px;align-content:start;min-width:0}
@@ -154,6 +159,7 @@ ul.check li::before{content:"";width:18px;height:18px;margin-top:3px;border-radi
 footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
 
 @media (max-width:900px){
+  .pages{grid-template-columns:repeat(2,1fr)}
   .strip{grid-template-columns:repeat(2,1fr)}
   .offer,.calc{grid-template-columns:1fr}
   .flow,.wins{grid-template-columns:1fr}
@@ -207,7 +213,7 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
     <figure style="margin:0">
       <div class="screen">
         <div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-        <img src="assets/app-terrace-price.jpg" width="1400" height="765" alt="IdeasPlanner editor showing a 6288 by 4288 mm log cabin with a covered terrace and the price panel on the right">
+        <img src="assets/editor-live.jpg" width="1400" height="803" alt="The IdeasPlanner editor with a 5 by 5 metre cabin: pyramid roof, gutters, glazed double door and window, and the size settings on the right">
       </div>
       <div class="callouts">
         <div><strong>Real measurements</strong>Every wall, roof slope and opening in millimetres.</div>
@@ -252,10 +258,10 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
     </div>
     <ol class="strip">
       <li><img src="assets/step1.jpg" width="560" height="460" loading="lazy" alt="2D floor plan of a 5 by 5 metre cabin with dimensions in millimetres"><span><b>1</b> Set the floor plan in mm</span></li>
-      <li><img src="assets/step2.jpg" width="660" height="400" loading="lazy" alt="The same cabin in 3D with a gable roof"><span><b>2</b> See it in 3D</span></li>
-      <li><img src="assets/step3.jpg" width="660" height="400" loading="lazy" alt="The cabin with a pyramid roof and grey shingles"><span><b>3</b> Pick roof and cover</span></li>
-      <li><img src="assets/step4.jpg" width="660" height="400" loading="lazy" alt="The cabin with a double door and a window added"><span><b>4</b> Drop in doors and windows</span></li>
-      <li><img src="assets/pyramid-roof.jpg" width="1200" height="835" loading="lazy" alt="Rendered picture of the finished cabin with anthracite joinery and gutters"><span><b>5</b> Render it for the quote</span></li>
+      <li><img src="assets/step2.jpg" width="660" height="400" loading="lazy" alt="The cabin in 3D with a gable roof, a glazed double door and a window"><span><b>2</b> Add doors and windows</span></li>
+      <li><img src="assets/step3.jpg" width="660" height="400" loading="lazy" alt="The same cabin switched to a pyramid roof with grey shingles and gutters"><span><b>3</b> Change roof and cover</span></li>
+      <li><img src="assets/step4.jpg" width="660" height="400" loading="lazy" alt="The same cabin with anthracite windows and doors"><span><b>4</b> Pick the joinery colour</span></li>
+      <li><img src="assets/step5.jpg" width="1000" height="700" loading="lazy" alt="Rendered picture of the finished cabin"><span><b>5</b> Render and export the PDF</span></li>
     </ol>
   </section>
 
@@ -332,21 +338,19 @@ footer{padding-block:28px 40px;font-size:.85rem;color:var(--muted)}
     </div>
   </section>
 
-  <section>
+  <section id="pdf">
     <div class="head">
       <div class="eyebrow">What your customer receives</div>
-      <h2>A quote that looks like the building, not a parts list</h2>
+      <h2>An 8-page PDF, made by the planner in one click</h2>
+      <p class="muted">These are real pages from IdeasPlanner's “Export to PDF” for the cabin above: cover, 3D view, floor plan, four elevations and a kit specification.</p>
     </div>
-    <div class="deliver2">
-      <figure>
-        <img class="paper quote" src="assets/offer-pdf-page.jpg" width="662" height="880" loading="lazy" alt="Quote PDF page with a 3D view of a garden room and all main dimensions">
-        <figcaption><strong>Quote PDF</strong>3D view with all main sizes, your logo and your price. Sent the same day.</figcaption>
-      </figure>
-      <figure>
-        <img class="paper" src="assets/app-terrace-price.jpg" width="1400" height="765" loading="lazy" alt="The customer's own project open in the IdeasPlanner editor">
-        <figcaption><strong>Their own project link</strong>Invite the customer in. They change the design with you and only ever see your price.</figcaption>
-      </figure>
+    <div class="pages">
+      <figure><img class="paper" src="assets/pdf-cover.jpg" width="910" height="1287" loading="lazy" alt="PDF cover page with the IdeasPlanner logo and the project name Garden Studio 5x5"><figcaption>Cover with project name</figcaption></figure>
+      <figure><img class="paper" src="assets/pdf-3d.jpg" width="910" height="1287" loading="lazy" alt="PDF page with the 3D view of the cabin"><figcaption>3D view</figcaption></figure>
+      <figure><img class="paper" src="assets/pdf-front.jpg" width="910" height="1287" loading="lazy" alt="PDF page with the front elevation showing the door and window"><figcaption>Front, back, left and right views</figcaption></figure>
+      <figure><img class="paper" src="assets/pdf-spec.jpg" width="910" height="1287" loading="lazy" alt="PDF page with the kit specification: sizes, heights, areas, construction and elements"><figcaption>Kit specification: sizes, areas, doors and windows</figcaption></figure>
     </div>
+    <p class="muted" style="margin-top:16px">Every page carries the project number, author and date in the footer, so the factory knows exactly which version the customer approved.</p>
   </section>
 
   <section>
