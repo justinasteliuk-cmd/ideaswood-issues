@@ -1,0 +1,14 @@
+{
+  "decidedBy": "Justinas",
+  "decidedOn": "2026-12-07",
+  "note": "partner price = cost x factor, rounded with partnerPrice() (Sheets ROUND). Source of costs: TRUKSTAMOS-SAVIKAINOS.md",
+  "factors": {
+    "saunaCabins":       { "truck": 1.20, "container": 1.25, "status": "approved (proposal accepted: 'kitus daryk pats')" },
+    "squareSauna":       { "truck": 1.20, "container": 1.25, "status": "approved (as sauna cabins)" },
+    "pvcWindowsDoors":   { "truck": 1.25, "container": 1.25, "status": "approved (pricebook example value); needs PVC supplier cost list" },
+    "electricHeater":    { "truck": 1.30, "container": 1.30, "status": "decided by Justinas: 1.30" }
+  },
+  "costs": {
+    "waterFilter": { "truck": 195, "container": 195, "currency": "EUR", "status": "decided by Justinas: 195 (not 150)" }
+  }
+}

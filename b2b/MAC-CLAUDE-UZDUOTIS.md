@@ -77,6 +77,5 @@ Patikra: kaip runbook §4, plius:
 - **LH Plan+Bau (Haus Elisabeth Carsten Eckert, €79 477):** klientas atsisakė, prekė IdeasWood sandėlyje (mūsų turtas) iki pardavimo. Lape statusas: „IW stock – client cancelled…". Registre: užsakymą atšaukti (`cancelled`) arba perkelti į sandėlio atsargas, **neskaičiuoti** į aktyvius klientų užsakymus ar pajamas. **Prisijungimo LH Plan+Bau nekurti** (naujas sąrašas: `clients-2026-12-07.json` Drive, 6 klientai).
 - Prisijungimai: BM wood pirmas (testas), tada likę penki. Atnaujintas `clients-2026-12-07.json` jau be LH.
 
-## Laukia Justino sprendimų (blokuoja „ask price“)
-Iš `TRUKSTAMOS-SAVIKAINOS.md`: koeficientai **sauna cabins, square sauna, PVC, elektriniai kaitintuvai container (1,50 ar 1,30)**,
-taip pat vandens filtro savikaina (truck 195 / container 150, kuri teisinga). Tai 5 skaičiai, jie atrakina prekes, kurias partneriai jau mato.
+## Justino sprendimai dėl kainų (2026-12-07, atrakina „ask price")
+Faile `pricebook/coefficients.json`: sauna cabins ir square sauna 1,20 truck / 1,25 container; PVC 1,25; elektriniai kaitintuvai (container) **1,30**; vandens filtro savikaina **195** (truck ir container). Taikyti per `partnerPrice()`, tada paleisti palyginimo testą su lapais (runbook §3 b–e). Kategorijos be savikainos (termo mediena, PVC kainynas, WD, ALU pergolos, baldai, insulation, akriliniai įdėklai) lieka „ask price", kol Justinas atsiųs tiekėjų kainynus.
