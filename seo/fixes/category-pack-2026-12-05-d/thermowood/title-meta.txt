@@ -1,0 +1,16 @@
+Category: Thermowood (term ID 649; children 650 cladding, 651 decking, 652 battens)
+URL: https://ideaswood.eu/product-category/thermowood/
+Paste into: Rank Math box on the term edit screen (SEO Title / Description). Focus keyword: thermowood cladding
+Secondary: thermowood decking, thermowood boards for sale
+Template: default WooCommerce archive (curl 2026-12-05: body has et-tb-has-template/header/footer but NO et-tb-has-body). NOT the Divi body layout, so the <h1> line goes first, then the intro, then <!--iw-below-->, then the guide.
+H1 line to keep at the top of the description (this page has no other H1, see README-c.md):
+<h1>Thermowood cladding, decking and battens</h1>
+
+LIVE NOW (2026-12-05)
+Title: Thermowood Cladding, Decking & Battens | IdeasWood
+Meta:  Thermally modified Nordic pine at 212 °C (Thermo-D): 17 profiles of cladding, decking, battens and sauna staves, lengths 3.0–5.4 m. Ask for a quote.
+
+NEW
+Title: Thermowood Cladding, Decking & Boards for Sale | IdeasWood
+Meta:  Thermowood cladding in 7 profiles, TW-16 decking and TW-17 battens: 19 to 32 mm boards, lengths 3.0–5.4 m. Thermo-D 212 °C. UK, Ireland and EU delivery.
+(Title 58 characters, meta 152.)

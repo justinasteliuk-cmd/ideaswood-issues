@@ -1,0 +1,31 @@
+Subcategory titles and meta descriptions (Rank Math, facts from the Store API and live pages, 2026-12-05). Title max 60, meta 135-155.
+
+== Thermowood cladding (term 650, /product-category/thermowood/cladding/)
+LIVE: Thermowood Cladding Boards – TW Profiles | IdeasWood
+NEW Title: Thermowood Cladding Boards, 7 TW Profiles | IdeasWood
+NEW Meta:  Thermowood cladding in 7 profiles: tongue and groove, half lap, double and triple groove, plain board. 19, 26 and 32 mm thick. UK and EU delivery.
+
+== Thermowood decking (term 651, /product-category/thermowood/decking/)
+LIVE: Thermowood Decking Board TW-16 | IdeasWood
+NEW Title: Thermowood Decking Board TW-16, 26 mm | IdeasWood
+NEW Meta:  Grooved thermowood decking board TW-16, 26 mm thick in 92, 117 and 140 mm widths, thermally modified pine, Thermo-D 212 °C. UK and EU delivery.
+
+== Thermowood battens (term 652, /product-category/thermowood/battens/)
+LIVE: Thermowood Battens TW-17 | IdeasWood
+NEW Title: Thermowood Battens TW-17, 42 mm | IdeasWood
+NEW Meta:  Calibrated thermowood batten TW-17, 42 mm thick in 42, 68, 92, 117 and 140 mm widths, for substructures and screens. UK, Ireland and EU delivery.
+
+== Smart Line sheds & storage (term 671, /product-category/smart-line-series/smart-line-sheds-storage/)
+LIVE: Smart Line Sheds & Storage – Wooden Sheds | IdeasWood
+NEW Title: Smart Line Sheds & Storage – 54 Wooden Kits | IdeasWood
+NEW Meta:  54 Smart Line wooden sheds and storage buildings with 28 mm walls, from 3.6 to 18.5 m² inside. Timber kits delivered to the UK, Ireland and Europe.
+
+== Smart Line garages (term 672, /product-category/smart-line-series/smart-line-garages/)
+LIVE: Smart Line Timber Garages | IdeasWood
+NEW Title: Smart Line Timber Garages – 3 Kits | IdeasWood
+NEW Meta:  Smart Line timber garages with 44 mm walls: Oleandro 17 (14.3 m²), Olmo 27 (24.2 m²) and Alloro (47.1 m²). Delivered to the UK, Ireland and Europe.
+
+== Smart Line carports (term 673, /product-category/smart-line-series/smart-line-carports/)
+LIVE: Smart Line Wooden Carports | IdeasWood
+NEW Title: Smart Line Wooden Carports – 3 Kits | IdeasWood
+NEW Meta:  Smart Line open wooden carports: Prenia 19 classic (15 m²), Tamarindo 18 (16.8 m²) and Tamarindo 36 modern (29.5 m²). UK, Ireland and EU delivery.

@@ -1,0 +1,15 @@
+Category: Camping pods (term ID 667)
+URL: https://ideaswood.eu/product-category/camping-pods/
+Paste into: Rank Math box on the term edit screen (SEO Title / Description). Focus keyword: camping pods for sale
+Secondary: wooden camping pods, glamping pods for sale, wooden pods for sale, timber glamping pods
+Divi body layout: NO (no et-tb-has-body in the body class, checked 2026-12-05). Default WooCommerce archive.
+H1 line to keep at the top of the description (this page has no other H1, see README):
+<h1>Camping pods for sale</h1>
+
+LIVE NOW (2026-12-05)
+Title: Camping pods | IdeasWood
+Meta:  Camping pods Two timber camping pods for campsites, farms and holiday parks: an insulated 2.4 x 3.0 m pod for two people at €5,336, and a 3 x 5.9 m pod with 28 mm walls at €4,866. ...
+
+NEW
+Title: Camping Pods for Sale – Wooden Glamping Pods | IdeasWood
+Meta:  Wooden camping pods for sale from 3 x 3 to 4 x 10 m, plus an insulated 2.4 x 3 m pod for two. Timber glamping pods delivered to the UK, Ireland and Europe.

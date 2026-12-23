@@ -1,0 +1,15 @@
+Category: Villas/country houses (term ID 666)
+URL: https://ideaswood.eu/product-category/villas-country-houses/
+Paste into: Rank Math box on the term edit screen (SEO Title / Description). Focus keyword: log house kits
+Secondary: wooden house kits, log cabin house kits UK, log villa kits, timber frame house kits (only as a search term, the page lists solid log kits)
+Divi body layout: NO (no et-tb-has-body in the body class, checked 2026-12-05). Default WooCommerce archive.
+H1 line to keep at the top of the description (this page has no other H1, see README):
+<h1>Log house kits: villas and country houses</h1>
+
+LIVE NOW (2026-12-05)
+Title: Villas/country houses | IdeasWood
+Meta:  Villas and country houses 38 log houses from €14,871 to €61,900, from 22 m² up to 132 m² inside, with three to eleven rooms. ... (live text shows prices)
+
+NEW
+Title: Log House Kits for Sale – Wooden House Kits | IdeasWood
+Meta:  Log house kits: 38 villas and country houses with 44, 58 or 68 mm solid log walls, from 22 to 118 m² inside. Delivered to the UK, Ireland and Europe.
