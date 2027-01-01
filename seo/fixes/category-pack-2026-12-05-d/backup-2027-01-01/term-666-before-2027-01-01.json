@@ -1,0 +1,32 @@
+{
+  "id": 666,
+  "name": "Villas/country houses",
+  "slug": "villas-country-houses",
+  "parent": 0,
+  "description": "<h1>Villas and country houses</h1>\r\n<p>38 log houses from €14,871 to €61,900, from 22 m² up to 132 m² inside, with three to eleven rooms. Most have 68 or 58 mm solid log walls, and many have a large terrace or balcony. Delivered as a kit to the UK, Ireland and Europe.</p>\r\n<!--iw-below-->\r\n<h2>Choosing a log house</h2>\r\n<table>\r\n<thead><tr><th>Wall</th><th>Models</th><th>Price</th></tr></thead>\r\n<tbody>\r\n<tr><td>44 mm</td><td>3</td><td>€19,617 – €25,544</td></tr>\r\n<tr><td>58 mm</td><td>12</td><td>€25,118 – €58,426</td></tr>\r\n<tr><td>68 mm</td><td>22</td><td>€14,871 – €61,900</td></tr>\r\n</tbody></table>\r\n<p><strong>Rooms and space.</strong> Smaller houses have three or four rooms; the largest have up to eleven and more than 100 m² inside. 30 models have a terrace, some over 50 m².</p>\r\n<p><strong>Glazing.</strong> Windows and doors are double glazed on the models that list glazing.</p>\r\n<p><strong>Permission and foundation.</strong> A house you live in needs planning permission and building approval. Your builder prepares the foundation.</p>\r\n<p>See <a href=\"https://ideaswood.eu/product-category/insulated-wooden-houses/\">insulated wooden houses</a> for compact homes, and <a href=\"https://ideaswood.eu/how-much-does-a-garden-cabin-cost/\">our price guide</a> for typical budgets.</p>\r\n<h2>Log house questions</h2>\r\n<p><strong>58 or 68 mm?</strong> Both are solid logs. 68 mm walls hold heat a little better and are used on most of the larger houses.</p>\r\n<p><strong>Do you deliver to the UK and Ireland?</strong> Yes, as well as across Europe.</p>",
+  "display": "default",
+  "image": null,
+  "menu_order": 0,
+  "count": 38,
+  "_links": {
+    "self": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/666",
+        "targetHints": {
+          "allow": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories"
+      }
+    ]
+  }
+}

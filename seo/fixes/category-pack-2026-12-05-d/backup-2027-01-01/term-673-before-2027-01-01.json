@@ -1,0 +1,37 @@
+{
+  "id": 673,
+  "name": "Carports",
+  "slug": "smart-line-carports",
+  "parent": 669,
+  "description": "<h1>Smart Line Wooden Carports</h1>",
+  "display": "default",
+  "image": null,
+  "menu_order": 0,
+  "count": 3,
+  "_links": {
+    "self": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/673",
+        "targetHints": {
+          "allow": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories"
+      }
+    ],
+    "up": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/669"
+      }
+    ]
+  }
+}

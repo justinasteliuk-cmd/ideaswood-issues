@@ -1,0 +1,37 @@
+{
+  "id": 670,
+  "name": "Garden cabins",
+  "slug": "smart-line-garden-cabins",
+  "parent": 669,
+  "description": "<h1>Smart Line Garden Cabins</h1>",
+  "display": "default",
+  "image": null,
+  "menu_order": 0,
+  "count": 117,
+  "_links": {
+    "self": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/670",
+        "targetHints": {
+          "allow": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories"
+      }
+    ],
+    "up": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/669"
+      }
+    ]
+  }
+}

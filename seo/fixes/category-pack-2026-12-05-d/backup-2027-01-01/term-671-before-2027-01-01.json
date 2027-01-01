@@ -1,0 +1,37 @@
+{
+  "id": 671,
+  "name": "Sheds &amp; storage",
+  "slug": "smart-line-sheds-storage",
+  "parent": 669,
+  "description": "<h1>Smart Line Sheds and Storage</h1>",
+  "display": "default",
+  "image": null,
+  "menu_order": 0,
+  "count": 54,
+  "_links": {
+    "self": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/671",
+        "targetHints": {
+          "allow": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories"
+      }
+    ],
+    "up": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/669"
+      }
+    ]
+  }
+}

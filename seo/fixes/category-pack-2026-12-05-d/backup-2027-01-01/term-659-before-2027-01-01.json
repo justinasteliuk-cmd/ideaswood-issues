@@ -1,0 +1,32 @@
+{
+  "id": 659,
+  "name": "Insulated wooden houses",
+  "slug": "insulated-wooden-houses",
+  "parent": 0,
+  "description": "<h1>Insulated wooden houses</h1>\r\n<p>Seven insulated wooden house kits for living, from €15,812 to €62,101, with 35 to 62 m² inside. Models include Verno, Kaia, Luni, Solari and Nordic L. Most have three or four rooms and are sold as an Economic or a Premium set, delivered to the UK, Ireland and Europe.</p>\r\n<!--iw-below-->\r\n<h2>Before you choose a house kit</h2>\r\n<p><strong>Size.</strong> Verno has 35 m² inside, Luni 47 m², Kaia and Solari about 50 m². The floor plan and room list are on each product page.</p>\r\n<p><strong>Economic or Premium.</strong> Five models come in both sets. Compare them on the product page.</p>\r\n<p><strong>Permission.</strong> A house you live in needs planning permission and building approval in your country. Check this before you order.</p>\r\n<p><strong>Foundation.</strong> A strip, pad or slab foundation, prepared by a local builder.</p>\r\n<p>Read <a href=\"https://ideaswood.eu/everything-you-need-to-know-about-insulation-kits-for-sheds-cabins-modular-homes/\">how insulation kits work</a> and <a href=\"https://ideaswood.eu/pvc-windows-for-log-cabins/\">which windows we recommend</a>. For larger homes, see <a href=\"https://ideaswood.eu/product-category/villas-country-houses/\">villas and country houses</a>.</p>\r\n<h2>House kit questions</h2>\r\n<p><strong>Can I live in it all year?</strong> Yes, with the right insulation, heating and approvals for your site.</p>\r\n<p><strong>Can you change the layout?</strong> <a href=\"https://ideaswood.eu/price-my-cabin/\">Send us your plan</a> and we will price it.</p>",
+  "display": "default",
+  "image": null,
+  "menu_order": 0,
+  "count": 7,
+  "_links": {
+    "self": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/659",
+        "targetHints": {
+          "allow": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories"
+      }
+    ]
+  }
+}

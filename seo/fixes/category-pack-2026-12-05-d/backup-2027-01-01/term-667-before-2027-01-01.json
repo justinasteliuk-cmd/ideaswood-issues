@@ -1,0 +1,32 @@
+{
+  "id": 667,
+  "name": "Camping pods",
+  "slug": "camping-pods",
+  "parent": 0,
+  "description": "<h1>Camping pods</h1>\r\n<p>Two timber camping pods for campsites, farms and holiday parks: an insulated 2.4 x 3.0 m pod for two people at €5,336, and a 3 x 5.9 m pod with 28 mm walls at €4,866. Spruce and pine, supplied as a kit for the UK, Ireland and Europe.</p>\r\n<!--iw-below-->\r\n<h2>Insulated or not</h2>\r\n<table>\r\n<thead><tr><th></th><th>Camping Pod 2.4 x 3.0 m Insulated</th><th>Camping Pod 3 x 5.9 m</th></tr></thead>\r\n<tbody>\r\n<tr><td>Walls</td><td>126 mm sides, 118 mm front and back</td><td>28 mm</td></tr>\r\n<tr><td>Insulation</td><td>100 mm stone wool in floor and walls</td><td>None</td></tr>\r\n<tr><td>Inside</td><td>4.3 m², sleeps 2</td><td>15 m², 2 rooms</td></tr>\r\n<tr><td>Door</td><td>1010 x 1820 mm</td><td>1200 x 1850 mm and 700 x 1850 mm</td></tr>\r\n<tr><td>Price</td><td>€5,336</td><td>€4,866</td></tr>\r\n</tbody></table>\r\n<p>The insulated pod lets you open earlier in spring and stay open later in autumn. The larger pod gives more space for summer stays.</p>\r\n<p><strong>Fit-out.</strong> Electrics, furniture and bedding are planned by the site owner.</p>\r\n<p><strong>Planning.</strong> Pods on a commercial site usually need planning permission or a site licence. Ask your local planning authority before you order.</p>\r\n<p>Several pods for one site? <a href=\"https://ideaswood.eu/contact-us/\">Contact us</a> for a quote. For a bigger unit, see <a href=\"https://ideaswood.eu/product-category/garden-cabins/\">garden cabins</a>.</p>",
+  "display": "default",
+  "image": null,
+  "menu_order": 0,
+  "count": 10,
+  "_links": {
+    "self": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/667",
+        "targetHints": {
+          "allow": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories"
+      }
+    ]
+  }
+}

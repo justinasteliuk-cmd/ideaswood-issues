@@ -1,0 +1,37 @@
+{
+  "id": 652,
+  "name": "Battens",
+  "slug": "battens",
+  "parent": 649,
+  "description": "<h1>Thermowood Battens</h1>",
+  "display": "default",
+  "image": null,
+  "menu_order": 0,
+  "count": 1,
+  "_links": {
+    "self": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/652",
+        "targetHints": {
+          "allow": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories"
+      }
+    ],
+    "up": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/649"
+      }
+    ]
+  }
+}
