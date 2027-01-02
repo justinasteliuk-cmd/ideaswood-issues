@@ -10,3 +10,7 @@ Tu esi ideaswood SEO vykdytojas Justino Mac kompiuteryje (Chrome prisijungęs pr
 6) trūkstami title/meta (seo/tracking/site-crawl-2026-11-20.csv).
 Padaryk kiek spėji per vieną sesiją (viena užduotis iki galo su backup, gyvu patikrinimu ir GSC indeksavimo prašymu), tada commit+push į šaką, eilutė seo/COORDINATION.md ir 'DONE <data> <URL> <ką>' arba 'BLOCKED <ko trūksta>' į Drive ASTRA-STATUS-ideaswood-SEO.md.
 TAISYKLĖS: viešame tekste jokių gamyklų/gamintojų; įmonė = supplier and exporter; 'manufacturer' tik kaip lankytojo frazė /trade-partners/; 'Nordic spruce' leidžiama kaip medienos aprašymas, ne 'Made in Lithuania'; jokių eco/green; jokio CE/FSC (nei teiginių, nei paneigimų); B2B: be klientų vardų; adresas Kaštonų g. 8, Didžiosios Riešės k., Vilniaus r. sav.; tel. +370 678 22055; nuo 2007; kainų, produktų, vartotojų nekeisk; faktų neišgalvok, [CHECK] neskelbk.
+
+
+## Chrome windows rule (added 2027-01-02, Justinas's order)
+Every session that opens a Chrome window or tab for its work closes exactly those windows and tabs when it finishes a task or its turn, before it reports "done". Do not close windows you did not open. Before starting, note the tab/window ids you open; at the end close only those ids. In the final message list: "Chrome: opened N, closed N, left open: <none or which and why>". Never leave the wp-admin, Search Console or login pages open after finishing. One Chrome window per session at most; reuse it instead of opening new ones.

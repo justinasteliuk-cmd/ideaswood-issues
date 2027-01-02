@@ -9,3 +9,7 @@ Single sources of truth
 Order of work (M): 1 sauna categories (seo/fixes/sauna-categories-2026-11-21), 2 missing titles/meta, 3 Nordic/factory wording, 4 new pages (content 11, 13, 15, 23), 5 content 16-22, 6 schema/robots/Bing.
 Rules for both: no factories/producers in public text, company = supplier and exporter, "manufacturer" only as the visitor's phrase on /trade-partners/, DECISION 2026-11-21 (Justinas): 'Nordic spruce' (slow-grown) IS allowed as a timber description; still NOT allowed: 'Made in Lithuania', 'Nordic' as styling, eco/green, no CE for saunas, address Kaštonų g. 8 etc., no invented facts, no price/product/user changes, backup before editing.
 Handoff checks: C verifies each DONE line on the live URL by curl the next morning and marks it verified or reopens it.
+
+
+## Chrome windows rule (added 2027-01-02, Justinas's order)
+Every session that opens a Chrome window or tab for its work closes exactly those windows and tabs when it finishes a task or its turn, before it reports "done". Do not close windows you did not open. Before starting, note the tab/window ids you open; at the end close only those ids. In the final message list: "Chrome: opened N, closed N, left open: <none or which and why>". Never leave the wp-admin, Search Console or login pages open after finishing. One Chrome window per session at most; reuse it instead of opening new ones.
