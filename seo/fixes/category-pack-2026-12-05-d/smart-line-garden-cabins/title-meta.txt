@@ -1,0 +1,16 @@
+Category: Smart Line garden cabins (term ID 670, parent smart-line-series 669)
+URL: https://ideaswood.eu/product-category/smart-line-series/smart-line-garden-cabins/
+Paste into: Rank Math box on the term edit screen (SEO Title / Description). Focus keyword: wooden garden cabin kits
+Secondary: garden cabins UK, small log cabins for sale
+Template: default WooCommerce archive (curl 2026-12-05: body has et-tb-has-template/header/footer but NO et-tb-has-body). NOT the Divi body layout, so the <h1> line goes first, then the intro, then <!--iw-below-->, then the guide.
+H1 line to keep at the top of the description (this page has no other H1, see README-c.md):
+<h1>Wooden garden cabin kits</h1>
+
+LIVE NOW (2026-12-05)
+Title: Smart Line Garden Cabins – Timber Cabin Kits | IdeasWood
+Meta:  117 Smart Line garden cabins, from compact cabins to larger garden buildings. Timber kits delivered to the UK, Ireland and Europe.
+
+NEW
+Title: Wooden Garden Cabin Kits UK – Smart Line | IdeasWood
+Meta:  117 wooden garden cabin kits from 2.9 to 43.4 m² inside, with 34 mm or 44 mm walls. Small log cabins for sale, delivered to the UK, Ireland and Europe.
+(Title 52 characters, meta 151.)

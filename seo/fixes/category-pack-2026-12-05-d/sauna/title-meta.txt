@@ -1,0 +1,13 @@
+Category: Sauna (parent, term ID 27)
+URL: https://ideaswood.eu/product-category/sauna/
+Paste into: Rank Math box on the term edit screen (SEO Title / Description). Focus keyword: sauna kits
+Secondary: garden sauna, outdoor saunas for sale, sauna cabin kits
+Template: Divi Theme Builder body layout (et-tb-has-body, checked 2026-12-05 by curl). Marker first: the layout prints its own H1 and never shows text before <!--iw-below-->, so intro and guide both show under the grid.
+
+LIVE NOW (2026-12-05)
+Title: Outdoor Saunas – Barrel, Pod & Cabin Saunas | IdeasWood
+Meta:  Barrel saunas, sauna pods and cabin saunas in Nordic spruce, pine and thermowood. Retail and trade supply across the UK and Europe.
+
+NEW
+Title: Sauna Kits for Sale – Garden & Indoor Saunas | IdeasWood
+Meta:  Sauna kits: barrel saunas, a sauna pod, garden sauna cabins for 2-8 people and an indoor sauna in 14 sizes. Delivered to the UK, Ireland and Europe.

@@ -1,0 +1,37 @@
+{
+  "id": 650,
+  "name": "Cladding",
+  "slug": "cladding",
+  "parent": 649,
+  "description": "<h1>Thermowood Cladding Boards</h1>",
+  "display": "default",
+  "image": null,
+  "menu_order": 0,
+  "count": 7,
+  "_links": {
+    "self": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/650",
+        "targetHints": {
+          "allow": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories"
+      }
+    ],
+    "up": [
+      {
+        "href": "https://ideaswood.eu/wp-json/wc/v3/products/categories/649"
+      }
+    ]
+  }
+}
