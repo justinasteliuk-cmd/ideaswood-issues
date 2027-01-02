@@ -231,3 +231,4 @@ M DONE speed-eu iw-speed-3p.php v2 INSTALLED (recaptcha+wc-blocks parked, gsi on
 - M DONE com-pagination 2027-01-02 (step 5, no PHP): /shop/page/N/, /page/N/ -> 301 to /shop/ and /; /blog/page/5+/ -> /blog/. The shop really pages with ?product-page=N, so /shop/page/N/ was always a copy of page 1. Category /page/2/ untouched.
 - M DONE com-images 2027-01-02 (step 13, part): 12 home page photos 7.1 MB -> 2.3 MB (WebP, same pictures). Still heavy: product gallery photos (about 0.5 MB each).
 - M TODO com: second H1 "All Products" on /shop/ (Theme Builder body), product gallery photos, LiteSpeed JS/CSS combine + crawler (needs a checkout test and host limits), "Factory paint" option labels (product options lane), 5 "-UK" products [CHECK], prices of Helmand 9.84 x 29.52 and Garage 10.49 x 17.06 (Justinas).
+- M DONE com-gsc-home 2027-01-02: indexing requested for the home page (property https://ideaswood.com/).
